@@ -18,7 +18,7 @@ The copies on the pages are smaller, because GitHub takes no file over 100 MB. T
 
 ## What is here
 
-- `index.html`, `pebble/`, `lighthouse/`, `soccer/`, `trailer/`: the site, with the web copies of the films. `tools/site.py` writes the pages, `tools/web.sh` and `tools/pictures.py` make what they show.
+- `index.html`, `pebble/`, `lighthouse/`, `soccer/`, `trailer/`: the site, with the web copies of the films. `tools/site.py` writes the pages, `tools/web.sh` and `tools/pictures.py` make what they show. `films/` is one page that introduces all five films, written by `tools/films.py`.
 - `programs/`: the programs that made the films, one folder for each film and version, and one for the trailer of all three. Each has a README. They need [Blender](https://www.blender.org/) 5.2, Python with numpy, scipy and Pillow, and ffmpeg. The voices need an OpenAI key. The recordings and the rendered pictures are not included.
 
 ## Who made it
