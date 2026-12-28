@@ -123,7 +123,7 @@ footer p {{ max-width: 46rem; }}
     <div>
       <h2>How the films came about</h2>
       <p>Ken Kahn had the idea. Claude, an AI, wrote the stories and made the films in code. Ken’s post shows what the prompts were:</p>
-      <p><a href="https://docs.google.com/document/d/1lby-3bB2ye6y4ZhF2TM_2JmfkwxX27K4VF7D1hzuMDs/edit?usp=sharing">Claude made three animated stories about Euclid’s proof there is no limit to the prime numbers</a></p>
+      <p><a href="https://docs.google.com/document/d/1lby-3bB2ye6y4ZhF2TM_2JmfkwxX27K4VF7D1hzuMDs/edit?usp=sharing">Claude made three animated stories about Euclid’s proof that there is no limit to the prime numbers</a></p>
     </div>
   </div>
   <footer><p>The voices are AI-generated, by OpenAI. Posters and full-quality copies are on <a href="{WEB}">the films’ own site</a>.</p></footer>
