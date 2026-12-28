@@ -2,9 +2,9 @@
 import os, re, shutil
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); H = os.path.dirname(R); OUT = os.path.join(R, 'programs'); n = 0
 if os.path.isdir(OUT): shutil.rmtree(OUT)
-for d in ('one-more-pebble-watercolor', 'last-lighthouse', 'the-one-left-over', 'euclid-trilogy'):
+for d in ('one-more-pebble', 'one-more-pebble-clay', 'one-more-pebble-watercolor', 'last-lighthouse', 'the-one-left-over', 'euclid-trilogy'):
     for root, dirs, files in os.walk(os.path.join(H, d)):
-        dirs[:] = [x for x in dirs if x not in ('cache', 'frames', 'out', 'raw', '__pycache__', 'test')]
+        dirs[:] = [x for x in dirs if x not in ('cache', 'frames', 'out', 'raw', '__pycache__', 'test') and not x.startswith('frames_')]
         for f in files + (['bl.sh'] if root == os.path.join(H, d) and os.path.exists(os.path.join(root, 'cache', 'bl.sh')) else []):
             p = os.path.join(root, 'cache', f) if f == 'bl.sh' else os.path.join(root, f)
             if not f.endswith(('.py', '.sh', '.md', '.json')): continue

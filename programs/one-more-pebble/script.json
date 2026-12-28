@@ -1,0 +1,391 @@
+{
+ "title": "One More Pebble",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "teller": {
+   "voice": "coral",
+   "instructions": "You are a wonderful storyteller telling a true-feeling story to one clever girl of about ten, beside a fire. Warm, wry, full of wonder and secret amusement. A lively, natural storytelling pace that moves along, quick rather than slow, with only short pauses. Every word clear. Never babyish, never sing-song."
+  },
+  "hush": {
+   "voice": "coral",
+   "instructions": "You are a wonderful storyteller at the most wondering moment of the story, telling a great secret to one clever girl of about ten. Hushed and awed but quick with gathering excitement; short pauses only. Every word clear."
+  },
+  "zuri": {
+   "voice": "nova",
+   "pitch": 1.09,
+   "instructions": "You are a nine-year-old girl: bright, serious, curious, a little stubborn. A real child's natural voice, light and quick, full of feeling. Not a cartoon."
+  },
+  "gran": {
+   "voice": "sage",
+   "pitch": 0.93,
+   "instructions": "You are a very old African grandmother by a fire at night. Low, slow, slightly cracked voice, dry humor and deep tenderness."
+  },
+  "tau": {
+   "voice": "nova",
+   "pitch": 1.24,
+   "instructions": "You are a mischievous three-year-old boy playing a trick on his big sister. Gleeful, giggly, sing-song toddler voice. Speak slowly."
+  },
+  "tauq": {
+   "voice": "nova",
+   "pitch": 1.2,
+   "instructions": "You are a three-year-old boy whispering a delicious secret to his big sister. A soft, breathy, happy whisper. Speak slowly."
+  }
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "who": "teller",
+   "text": "About twenty thousand years ago, beside a great lake in Africa, there lived a girl."
+  },
+  {
+   "id": "a2",
+   "who": "teller",
+   "text": "Nobody remembers her name. So let's call her Zuri."
+  },
+  {
+   "id": "a3",
+   "who": "teller",
+   "text": "She had no pencil, no paper, and no school. But she was every bit as clever as you are."
+  },
+  {
+   "id": "a4",
+   "who": "teller",
+   "text": "Her people speared catfish, with points of carved bone... and kept well away from the hippos."
+  },
+  {
+   "id": "b1",
+   "who": "teller",
+   "text": "But what Zuri loved best was pebbles. She liked to lay them out in rectangles."
+  },
+  {
+   "id": "b2",
+   "who": "teller",
+   "text": "Twelve pebbles? Two rows of six. Or three rows of four. Lovely."
+  },
+  {
+   "id": "b3",
+   "who": "tau",
+   "text": "One more!"
+  },
+  {
+   "id": "b4",
+   "who": "teller",
+   "text": "That was Tau, her little brother. He thought this was the funniest joke in the world."
+  },
+  {
+   "id": "b5",
+   "who": "teller",
+   "text": "Because thirteen won't make a rectangle. In two rows, there's one left over. In three rows, one left over. All that thirteen would ever make was one long, thin line."
+  },
+  {
+   "id": "b6",
+   "who": "teller",
+   "text": "Zuri had a name for numbers like that. She called them stubborn. You may know them as prime numbers."
+  },
+  {
+   "id": "c1",
+   "who": "teller",
+   "text": "Two is stubborn. Three is stubborn. Four makes two rows of two. Five is stubborn. Six makes a rectangle. Seven... doesn't."
+  },
+  {
+   "id": "c2",
+   "who": "teller",
+   "text": "And one? One is just a pebble."
+  },
+  {
+   "id": "c3",
+   "who": "teller",
+   "text": "Zuri cut the stubborn numbers into a bone. Two. Three. Five. Seven. And then the bone was full."
+  },
+  {
+   "id": "c4",
+   "who": "teller",
+   "text": "She couldn't stop hunting for the stubborn ones. People said she was a little stubborn herself."
+  },
+  {
+   "id": "d1",
+   "who": "teller",
+   "text": "But the farther she counted, the harder they were to find."
+  },
+  {
+   "id": "d2",
+   "who": "teller",
+   "text": "After a hundred and thirteen, she laid out number after number after number. Thirteen numbers in a row, and every single one made a rectangle."
+  },
+  {
+   "id": "d3",
+   "who": "hush",
+   "text": "Had she already found the last one?"
+  },
+  {
+   "id": "d4",
+   "who": "teller",
+   "text": "Then came a hundred and twenty-seven."
+  },
+  {
+   "id": "d5",
+   "who": "teller",
+   "text": "Stubborn!"
+  },
+  {
+   "id": "e1",
+   "who": "teller",
+   "text": "That night, by the fire, she asked the question that had been worrying her all day."
+  },
+  {
+   "id": "e2",
+   "who": "zuri",
+   "text": "Grandmother? Do the stubborn numbers ever run out?"
+  },
+  {
+   "id": "e3",
+   "who": "gran",
+   "text": "Everything runs out, little one. The fish. The fire. Even grandmothers."
+  },
+  {
+   "id": "e4",
+   "who": "teller",
+   "text": "Zuri did not like that answer. Not one bit."
+  },
+  {
+   "id": "e5",
+   "who": "zuri",
+   "text": "There must be something that never runs out."
+  },
+  {
+   "id": "f1",
+   "who": "teller",
+   "text": "So in the morning, she tried something new. She picked just three stubborn numbers: two, three, and five. What if those were the only ones in the whole world?"
+  },
+  {
+   "id": "q1",
+   "who": "teller",
+   "text": "She needed one pile that all three could share. Two and five were easy: two rows of five."
+  },
+  {
+   "id": "q2",
+   "who": "teller",
+   "text": "But three wanted a share as well."
+  },
+  {
+   "id": "q3",
+   "who": "zuri",
+   "text": "Then I'll make one of these for every pebble in the three!"
+  },
+  {
+   "id": "q4",
+   "who": "teller",
+   "text": "One was down already, so away came a pebble."
+  },
+  {
+   "id": "q5",
+   "who": "teller",
+   "text": "Down went another, and away came another."
+  },
+  {
+   "id": "q6",
+   "who": "teller",
+   "text": "Down went one more, and away came the last. The line was empty, so she was done."
+  },
+  {
+   "id": "q7",
+   "who": "teller",
+   "text": "Ten, and ten, and ten. Zuri had no word for that. You do: multiplying. Three times two times five. Thirty pebbles."
+  },
+  {
+   "id": "r1",
+   "who": "teller",
+   "text": "Now, rows of two? End to end. Perfect."
+  },
+  {
+   "id": "r2",
+   "who": "teller",
+   "text": "Rows of three? One from each. Perfect."
+  },
+  {
+   "id": "r3",
+   "who": "teller",
+   "text": "Rows of five? Stack them up. Perfect."
+  },
+  {
+   "id": "f4",
+   "who": "tau",
+   "text": "One more!"
+  },
+  {
+   "id": "f5",
+   "who": "zuri",
+   "text": "Tau! You spoiled it!"
+  },
+  {
+   "id": "f6",
+   "who": "teller",
+   "text": "And he had. Rows of two: one left over. Rows of three: one left over. Rows of five: one left over. The same white pebble, every single time."
+  },
+  {
+   "id": "f8",
+   "who": "teller",
+   "text": "To fill another row, two needed two pebbles. Three needed three. Five needed five. And all they got was one."
+  },
+  {
+   "id": "f7",
+   "who": "teller",
+   "text": "Zuri opened her mouth to shout. And then, very slowly, she closed it again."
+  },
+  {
+   "id": "g1",
+   "who": "hush",
+   "text": "One more pebble had spoiled all her rectangles at once. Two, three and five could do nothing with thirty-one."
+  },
+  {
+   "id": "g2",
+   "who": "teller",
+   "text": "Nothing could! Thirty-one was stubborn too. So her three weren't the only ones."
+  },
+  {
+   "id": "g3",
+   "who": "zuri",
+   "text": "Tau! Do it again!"
+  },
+  {
+   "id": "h1",
+   "who": "teller",
+   "text": "This time she picked two and seven. Two sevens are fourteen."
+  },
+  {
+   "id": "h2",
+   "who": "tau",
+   "text": "One more!"
+  },
+  {
+   "id": "h3",
+   "who": "teller",
+   "text": "Fifteen. And fifteen does make a rectangle: three rows of five. But look at its short side. Three! That's stubborn, and it isn't one of the two she picked."
+  },
+  {
+   "id": "h4",
+   "who": "teller",
+   "text": "Just luck? No. Suppose the short side isn't stubborn. Say it's four. Then four splits into two and two, and the whole rectangle slides into a thinner one."
+  },
+  {
+   "id": "h5",
+   "who": "teller",
+   "text": "So make any rectangle as thin as it will go, and its short side has to be stubborn."
+  },
+  {
+   "id": "i1",
+   "who": "hush",
+   "text": "That night, Zuri lay under the stars, and thought a thought as big as the sky."
+  },
+  {
+   "id": "i2",
+   "who": "hush",
+   "text": "Suppose there were a bone with every stubborn number on it. All of them, right down to the very last."
+  },
+  {
+   "id": "i3",
+   "who": "hush",
+   "text": "Now multiply them all together. That's a pile with more pebbles than there are stars, and every number on the bone can share it. Rows of two, rows of three, even rows of the very last one: perfect."
+  },
+  {
+   "id": "i4",
+   "who": "tauq",
+   "text": "One more."
+  },
+  {
+   "id": "i5",
+   "who": "hush",
+   "text": "Rows of two: one left over. Rows of three: one left over. Five. Seven. Eleven. All the way down to the very last... one left over."
+  },
+  {
+   "id": "j1",
+   "who": "teller",
+   "text": "So what is that enormous number? Maybe it's stubborn itself. Or maybe it makes a rectangle, and then the thinnest one has a stubborn short side."
+  },
+  {
+   "id": "j2",
+   "who": "teller",
+   "text": "Either way, there's a stubborn number that is not on the bone. Because every number on the bone leaves one pebble over."
+  },
+  {
+   "id": "j3",
+   "who": "hush",
+   "text": "But the bone was supposed to have them all."
+  },
+  {
+   "id": "j4",
+   "who": "zuri",
+   "text": "Then there is no last one."
+  },
+  {
+   "id": "k1",
+   "who": "zuri",
+   "text": "Grandmother! Wake up! I found something that never runs out!"
+  },
+  {
+   "id": "k2",
+   "who": "teller",
+   "text": "She showed her, pebble by pebble. And the old woman was quiet for a long, long time."
+  },
+  {
+   "id": "k3",
+   "who": "gran",
+   "text": "Well, little one. You are going to need another bone."
+  },
+  {
+   "id": "l1",
+   "who": "teller",
+   "text": "So Zuri began a new one. Eleven. Thirteen. Seventeen. Nineteen."
+  },
+  {
+   "id": "l2",
+   "who": "teller",
+   "text": "And in the end of it, she set a little piece of white quartz."
+  },
+  {
+   "id": "l3",
+   "who": "hush",
+   "text": "One more pebble."
+  },
+  {
+   "id": "m1",
+   "who": "teller",
+   "text": "The fish were eaten. The fires went out. A volcano covered the shore with ash. And twenty thousand years went by."
+  },
+  {
+   "id": "m2",
+   "who": "teller",
+   "text": "Then, in 1950, people digging beside that very lake found a small, dark bone. In one end is a piece of quartz. And down one side, somebody cut eleven notches, then thirteen, then seventeen, and then nineteen."
+  },
+  {
+   "id": "m3",
+   "who": "teller",
+   "text": "They are exactly the prime numbers between ten and twenty."
+  },
+  {
+   "id": "m4",
+   "who": "teller",
+   "text": "Nobody knows why. It may be a calendar. It may be luck. I made up Zuri. But the bone is real."
+  },
+  {
+   "id": "n1",
+   "who": "teller",
+   "text": "And so is the proof. A man called Euclid wrote it down, two thousand three hundred years ago, and it is still true."
+  },
+  {
+   "id": "n2",
+   "who": "teller",
+   "text": "Take any list of primes you like. Multiply them all together. Add one more pebble. And there will always, always be a prime that wasn't on your list."
+  },
+  {
+   "id": "n3",
+   "who": "hush",
+   "text": "They never run out."
+  },
+  {
+   "id": "n4",
+   "who": "tau",
+   "text": "One more!"
+  }
+ ]
+}

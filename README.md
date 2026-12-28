@@ -10,14 +10,16 @@ Three films for children about why the prime numbers never run out, all with the
 | [The Last Lighthouse](https://toontalk.github.io/euclid/lighthouse/) | lighthouses that all flash at once, and the beat after | science fiction |
 | [The One Left Over](https://toontalk.github.io/euclid/soccer/) | teams with nobody left over, and one more child | oil paint |
 
-Each film has a Making Of at its end, a trailer and a poster, and there is one trailer for all three. Captions can be switched on in every video.
+*One More Pebble* was made three times, with the same story, voices and music: [first in computer animation](https://toontalk.github.io/euclid/pebble/first/), then [in clay](https://toontalk.github.io/euclid/pebble/clay/) (a clay look; there is no real clay in it), and then in watercolor.
+
+Each of the three films in the table has a Making Of at its end, a trailer and a poster, and there is one trailer for all three. Captions can be switched on in every video.
 
 The copies on the pages are smaller, because GitHub takes no file over 100 MB. The films in full quality are under [Releases](https://github.com/ToonTalk/euclid/releases).
 
 ## What is here
 
 - `index.html`, `pebble/`, `lighthouse/`, `soccer/`, `trailer/`: the site, with the web copies of the films. `tools/site.py` writes the pages, `tools/web.sh` and `tools/pictures.py` make what they show.
-- `programs/`: the programs that made the films, one folder for each film and one for the trailer of all three. Each has a README. They need [Blender](https://www.blender.org/) 5.2, Python with numpy, scipy and Pillow, and ffmpeg. The voices need an OpenAI key. The recordings and the rendered pictures are not included.
+- `programs/`: the programs that made the films, one folder for each film and version, and one for the trailer of all three. Each has a README. They need [Blender](https://www.blender.org/) 5.2, Python with numpy, scipy and Pillow, and ffmpeg. The voices need an OpenAI key. The recordings and the rendered pictures are not included.
 
 ## Who made it
 

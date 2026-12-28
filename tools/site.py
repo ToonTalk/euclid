@@ -28,9 +28,16 @@ FILMS = dict(
   about='On a small Greek island there is a rule on the soccer field: equal teams, nobody left over. Thea lives at the top of all the steps, always comes last, and makes twelve children thirteen. So she sits on the wall and thinks about the numbers that never make equal teams, and hopes that they run out.',
   proof=[('Prime numbers', 'They are the crowds that never make equal teams, unless everybody is on one team.'), ('Multiply every prime on a list', 'Two children fetch friends until they are 2 × 3 = 6, then 6 × 5 = 30, then 30 × 7 = 210. That crowd makes teams of two, three, five and seven.'), ('Add one', 'One more child comes through the gate. With 211, every kind of team leaves one over.')],
   real='The island and the children are made up. The crowds are counted: there really are 210, 211 and 44,310 children in those pictures.'))
+VERSIONS = dict(
+ first=dict(name='One More Pebble, the first version', card='The first version', look='computer animation', dir='one-more-pebble', full='one-more-pebble.mp4', line='The first version, computer-animated', short='Smooth people, real-looking sand and water.',
+  about='This is how Zuri’s story was first told, on 25 December 2026. The clay and the watercolor versions were made from it. All three tell the same story, with the same voices and music. Only the pictures are different.',
+  how=['The people, the lake, the sky and every pebble are built and lit in Blender, by programs.', 'The notches on the bone in the museum follow the drawing that its discoverer, Jean de Heinzelin, published in 1957.', 'The lines on Euclid’s papyrus aren’t to scale here. The later versions put that right.']),
+ clay=dict(name='One More Pebble, in clay', card='In clay', look='a clay animation look', dir='one-more-pebble-clay', full='one-more-pebble-clay.mp4', line='In clay, but without any clay', short='Lumps, thumbprints and a lake of rolled blue clay.',
+  about='Here the story looks as if somebody had modeled it in clay and moved it by hand. There is no real clay in it: a program makes every lump and every thumbprint. The story, the voices and the music are those of the first version.',
+  how=['There are twelve poses a second, and each one stays for two pictures, as in many clay animations.', 'For every pose the clay is touched again, so skin and clothes change a little, and heads don’t come back to quite the same place.', 'Every mouth is one of seven shapes.', 'The lake is 84 rolls of blue clay that creep toward the shore.']))
 def tie(s): return re.sub(r'(\d) ([×+]) (?=\d)', '\\1\u00a0\\2\u00a0', s)          # a product stays on one line
-def head(k, title, desc, up, img, kind='video.movie'):
-    u = URL + ('' if k == 'all' else k + '/'); e = html.escape
+def head(k, title, desc, up, img, kind='video.movie', path=None):
+    u = URL + (path or ('' if k == 'all' else k + '/')); e = html.escape
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -90,7 +97,7 @@ def film(k):
     p += f'''    <p class="after"><a class="go" href="#film">Watch the whole film</a> <span>{spoken(full)}, with the Making Of</span></p>
   </section>
 
-  <section class="text">
+''' + (looks('') if k == 'pebble' else '') + f'''  <section class="text" id="proof">
     <h2>The proof in the film</h2>
     <p>Take any list of prime numbers. This shows that at least one is missing from it.</p>
     <ol class="proof">
@@ -140,6 +147,55 @@ def film(k):
 def card(k, up=''):
     f = FILMS[k]; return f'''      <a class="card {k}" href="{up}{k}/"><img src="{up}{k}/cover.jpg" width="1280" height="720" alt="" loading="lazy"><span class="name">{f['name']}</span><span class="what">{f['short']}</span><span class="long">{clock(FULL[k])}, {f['look']}</span></a>
 '''
+def vcard(v, up): q = VERSIONS[v]; return f'''      <a class="card pebble" href="{up}{v}/"><img src="{up}{v}/cover.jpg" width="1280" height="720" alt="" loading="lazy"><span class="name">{q['card']}</span><span class="what">{q['short']}</span><span class="long">{clock(FULL[v])}, {q['look']}</span></a>
+'''
+def looks(up, title='The same story in two other looks', text='The story was told three times: first in computer animation, then in clay, and then in watercolor. The voices and the music stayed the same.'): return f'''  <section>
+    <h2>{title}</h2>
+    <p class="text">{text}</p>
+    <div class="cards two">
+{''.join(vcard(v, up) for v in VERSIONS)}    </div>
+  </section>
+
+'''
+def version(v):
+    q = VERSIONS[v]; o = next(x for x in VERSIONS if x != v); big = os.path.join(HOME, q['dir'], 'out', q['full']); f = FILMS['pebble']
+    p = head('pebble', q['name'], q['about'].split('. ')[0] + '.', '../../', 'cover.jpg', path='pebble/' + v + '/')
+    p += f'''  <nav><a href="../../">Three stories, one proof</a><a href="../">One More Pebble</a></nav>
+  <header>
+    <h1>One More Pebble</h1>
+    <p class="text">{q['line']}</p>
+  </header>
+
+''' + video('film', '', 'film', 'cover.jpg', q['name'])
+    p += f'''  <p class="text story">{q['about']}</p>
+
+  <section class="text">
+    <h2>How it was made</h2>
+    <ul class="proof">
+''' + ''.join(f'      <li>{x}</li>\n' for x in q['how']) + f'''    </ul>
+    <p>The <a href="../#proof">proof in the film</a>, what is true in it, and all the words are on the page of the watercolor version.</p>
+    <h3>To keep</h3>
+    <ul class="files">
+      <li><a href="{REL}{q['full']}">The film in full quality</a><span>MP4, 1080p, {size(big)}</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>The same story in two other looks</h2>
+    <div class="cards two">
+{vcard(o, '../')}      <a class="card pebble" href="../"><img src="../cover-beach.jpg" width="1280" height="720" alt="" loading="lazy"><span class="name">In watercolor</span><span class="what">As if painted on paper, with a Making Of at the end.</span><span class="long">{clock(FULL['pebble'])}, a watercolor</span></a>
+    </div>
+  </section>
+
+  <footer class="text">
+    {CREDIT}
+  </footer>
+</main>
+<script src="../../site.js"></script>
+</body>
+</html>
+'''
+    os.makedirs(os.path.join(R, 'pebble', v), exist_ok=True); open(os.path.join(R, 'pebble', v, 'index.html'), 'w', encoding='utf-8', newline='\n').write(tie(p))
 def front():
     p = head('all', 'Three stories, one proof', 'Three films for children about why the prime numbers never run out: pebbles, lighthouses and soccer.', '', 'trailer/cover.jpg', 'website')
     p += '''  <header>
@@ -152,7 +208,7 @@ def front():
   <div class="cards">
 {''.join(card(k) for k in FILMS)}  </div>
 
-  <section class="text">
+''' + looks('pebble/', title='One More Pebble in two other looks', text='Zuri’s story was told three times: first in computer animation, then in clay, and then in watercolor. The voices and the music stayed the same.') + f'''  <section class="text">
     <h2>The proof</h2>
     <p>A prime number can’t be split into equal groups, except into groups of one or one single group: 2, 3, 5, 7, 11, 13 and so on. They get rarer and rarer. Around 2,300 years ago, Euclid showed that they never stop.</p>
     <ol class="proof">
@@ -173,7 +229,7 @@ def front():
   <section class="text">
     <h2>To keep</h2>
     <ul class="files">
-{''.join(f'      <li><a href="{REL}{f["full"]}">{f["name"]}</a><span>MP4, 1080p, {size(os.path.join(HOME, f["dir"], "out", f["full"]))}</span></li>' + chr(10) for f in FILMS.values())}      <li><a href="{REL}three-stories-one-proof.mp4">The trailer for all three</a><span>MP4, 1080p, {size(os.path.join(HOME, 'euclid-trilogy', 'out', 'three-stories-one-proof.mp4'))}</span></li>
+{''.join(f'      <li><a href="{REL}{f["full"]}">{f["name"]}</a><span>MP4, 1080p, {size(os.path.join(HOME, f["dir"], "out", f["full"]))}</span></li>' + chr(10) for f in FILMS.values())}{''.join(f'      <li><a href="{REL}{q["full"]}">{q["name"]}</a><span>MP4, 1080p, {size(os.path.join(HOME, q["dir"], "out", q["full"]))}</span></li>' + chr(10) for q in VERSIONS.values())}      <li><a href="{REL}three-stories-one-proof.mp4">The trailer for all three</a><span>MP4, 1080p, {size(os.path.join(HOME, 'euclid-trilogy', 'out', 'three-stories-one-proof.mp4'))}</span></li>
     </ul>
   </section>
 
@@ -188,4 +244,4 @@ def front():
     open(os.path.join(R, 'index.html'), 'w', encoding='utf-8', newline='\n').write(tie(p))
 if __name__ == '__main__':
     from PIL import Image
-    POSTER = {k: Image.open(os.path.join(R, k, 'poster.jpg')).size for k in FILMS}; FULL = {k: length(k + '/film.mp4') for k in FILMS}; [film(k) for k in FILMS]; front(); print('written', {k: clock(v) for k, v in FULL.items()})
+    POSTER = {k: Image.open(os.path.join(R, k, 'poster.jpg')).size for k in FILMS}; FULL = {**{k: length(k + '/film.mp4') for k in FILMS}, **{v: length('pebble/%s/film.mp4' % v) for v in VERSIONS}}; [film(k) for k in FILMS]; [version(v) for v in VERSIONS]; front(); print('written', {k: clock(v) for k, v in FULL.items()})
