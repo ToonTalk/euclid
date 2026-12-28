@@ -1,0 +1,545 @@
+{
+ "t1": {
+  "length": 3.444,
+  "heard": "20,000 years ago, a girl was laying out pebbles.",
+  "words": [
+   [
+    "20",
+    0.0,
+    0.38
+   ],
+   [
+    "000",
+    0.38,
+    0.74
+   ],
+   [
+    "years",
+    0.74,
+    1.0
+   ],
+   [
+    "ago",
+    1.0,
+    1.3
+   ],
+   [
+    "a",
+    1.6,
+    1.84
+   ],
+   [
+    "girl",
+    1.84,
+    2.0
+   ],
+   [
+    "was",
+    2.0,
+    2.32
+   ],
+   [
+    "laying",
+    2.32,
+    2.62
+   ],
+   [
+    "out",
+    2.62,
+    2.92
+   ],
+   [
+    "pebbles",
+    2.92,
+    3.18
+   ]
+  ],
+  "text": "Twenty thousand years ago, a girl was laying out pebbles."
+ },
+ "t2": {
+  "length": 2.164,
+  "heard": "12 made a perfect rectangle.",
+  "words": [
+   [
+    "12",
+    0.0,
+    0.56
+   ],
+   [
+    "made",
+    0.56,
+    0.88
+   ],
+   [
+    "a",
+    0.88,
+    1.08
+   ],
+   [
+    "perfect",
+    1.08,
+    1.44
+   ],
+   [
+    "rectangle",
+    1.44,
+    1.9
+   ]
+  ],
+  "text": "Twelve made a perfect rectangle."
+ },
+ "t3": {
+  "length": 1.811,
+  "heard": "13. Didn't.",
+  "words": [
+   [
+    "13",
+    0.0,
+    0.74
+   ],
+   [
+    "Didn't",
+    1.1,
+    1.66
+   ]
+  ],
+  "text": "Thirteen... didn't."
+ },
+ "t4": {
+  "length": 6.405,
+  "heard": "She called numbers like that stubborn, and the farther she counted, the harder they were to find.",
+  "words": [
+   [
+    "She",
+    0.0,
+    0.3
+   ],
+   [
+    "called",
+    0.3,
+    0.66
+   ],
+   [
+    "numbers",
+    0.66,
+    1.1
+   ],
+   [
+    "like",
+    1.1,
+    1.42
+   ],
+   [
+    "that",
+    1.42,
+    1.74
+   ],
+   [
+    "stubborn",
+    1.74,
+    2.14
+   ],
+   [
+    "and",
+    3.0,
+    3.06
+   ],
+   [
+    "the",
+    3.06,
+    3.28
+   ],
+   [
+    "farther",
+    3.28,
+    3.54
+   ],
+   [
+    "she",
+    3.54,
+    3.88
+   ],
+   [
+    "counted",
+    3.88,
+    4.2
+   ],
+   [
+    "the",
+    4.8,
+    5.04
+   ],
+   [
+    "harder",
+    5.04,
+    5.24
+   ],
+   [
+    "they",
+    5.24,
+    5.5
+   ],
+   [
+    "were",
+    5.5,
+    5.74
+   ],
+   [
+    "to",
+    5.74,
+    5.98
+   ],
+   [
+    "find",
+    5.98,
+    6.22
+   ]
+  ],
+  "text": "She called numbers like that stubborn. And the farther she counted, the harder they were to find."
+ },
+ "t5": {
+  "length": 1.514,
+  "heard": "A proof that is true.",
+  "words": [
+   [
+    "A",
+    0.0,
+    0.22
+   ],
+   [
+    "proof",
+    0.22,
+    0.58
+   ],
+   [
+    "that",
+    0.58,
+    0.8
+   ],
+   [
+    "is",
+    0.8,
+    1.0
+   ],
+   [
+    "true",
+    1.0,
+    1.32
+   ]
+  ],
+  "text": "A proof that is true."
+ },
+ "t6": {
+  "length": 1.639,
+  "heard": "A bone that is real.",
+  "words": [
+   [
+    "A",
+    0.0,
+    0.28
+   ],
+   [
+    "bone",
+    0.28,
+    0.68
+   ],
+   [
+    "that",
+    0.68,
+    0.98
+   ],
+   [
+    "is",
+    0.98,
+    1.1
+   ],
+   [
+    "real",
+    1.1,
+    1.48
+   ]
+  ],
+  "text": "A bone that is real."
+ },
+ "t7": {
+  "length": 2.419,
+  "heard": "and a little brother who always wants.",
+  "words": [
+   [
+    "and",
+    0.0,
+    0.18
+   ],
+   [
+    "a",
+    0.18,
+    0.38
+   ],
+   [
+    "little",
+    0.38,
+    0.6
+   ],
+   [
+    "brother",
+    0.6,
+    0.86
+   ],
+   [
+    "who",
+    0.86,
+    1.44
+   ],
+   [
+    "always",
+    1.44,
+    1.84
+   ],
+   [
+    "wants",
+    1.84,
+    2.24
+   ]
+  ],
+  "text": "And a little brother, who always wants..."
+ },
+ "t8": {
+  "length": 1.712,
+  "heard": "One more pebble.",
+  "words": [
+   [
+    "One",
+    0.0,
+    0.48
+   ],
+   [
+    "more",
+    0.48,
+    1.16
+   ],
+   [
+    "pebble",
+    1.16,
+    1.5
+   ]
+  ],
+  "text": "One More Pebble."
+ },
+ "b3": {
+  "length": 0.662,
+  "heard": "One more.",
+  "words": [
+   [
+    "One",
+    0.0,
+    0.24
+   ],
+   [
+    "more",
+    0.24,
+    0.5
+   ]
+  ],
+  "text": "One more!"
+ },
+ "e2": {
+  "length": 2.801,
+  "heard": "Grandmother, do the stubborn numbers ever run out?",
+  "words": [
+   [
+    "Grandmother",
+    0.0,
+    0.44
+   ],
+   [
+    "do",
+    0.66,
+    1.2
+   ],
+   [
+    "the",
+    1.2,
+    1.48
+   ],
+   [
+    "stubborn",
+    1.48,
+    1.66
+   ],
+   [
+    "numbers",
+    1.66,
+    2.02
+   ],
+   [
+    "ever",
+    2.02,
+    2.3
+   ],
+   [
+    "run",
+    2.3,
+    2.48
+   ],
+   [
+    "out",
+    2.48,
+    2.66
+   ]
+  ],
+  "text": "Grandmother? Do the stubborn numbers ever run out?"
+ },
+ "e3": {
+  "length": 6.716,
+  "heard": "Everything runs out, little one. The fish, the fire, even grandmothers.",
+  "words": [
+   [
+    "Everything",
+    0.0,
+    0.7
+   ],
+   [
+    "runs",
+    0.7,
+    1.12
+   ],
+   [
+    "out",
+    1.12,
+    1.44
+   ],
+   [
+    "little",
+    1.56,
+    1.74
+   ],
+   [
+    "one",
+    1.74,
+    2.06
+   ],
+   [
+    "The",
+    2.74,
+    2.94
+   ],
+   [
+    "fish",
+    2.94,
+    3.34
+   ],
+   [
+    "the",
+    3.94,
+    4.32
+   ],
+   [
+    "fire",
+    4.32,
+    4.52
+   ],
+   [
+    "even",
+    5.26,
+    5.62
+   ],
+   [
+    "grandmothers",
+    5.62,
+    6.34
+   ]
+  ],
+  "text": "Everything runs out, little one. The fish. The fire. Even grandmothers."
+ },
+ "e5": {
+  "length": 2.447,
+  "heard": "there must be something that never runs out.",
+  "words": [
+   [
+    "there",
+    0.0,
+    0.28
+   ],
+   [
+    "must",
+    0.28,
+    0.6
+   ],
+   [
+    "be",
+    0.6,
+    0.8
+   ],
+   [
+    "something",
+    0.8,
+    1.16
+   ],
+   [
+    "that",
+    1.16,
+    1.48
+   ],
+   [
+    "never",
+    1.48,
+    1.8
+   ],
+   [
+    "runs",
+    1.8,
+    2.06
+   ],
+   [
+    "out",
+    2.06,
+    2.3
+   ]
+  ],
+  "text": "There must be something that never runs out."
+ },
+ "f5": {
+  "length": 1.737,
+  "heard": "Tao, you spoiled it.",
+  "words": [
+   [
+    "Tao",
+    0.0,
+    0.36
+   ],
+   [
+    "you",
+    0.94,
+    1.12
+   ],
+   [
+    "spoiled",
+    1.12,
+    1.42
+   ],
+   [
+    "it",
+    1.42,
+    1.62
+   ]
+  ],
+  "text": "Tau! You spoiled it!"
+ },
+ "n4": {
+  "length": 0.984,
+  "heard": "One more.",
+  "words": [
+   [
+    "One",
+    0.0,
+    0.5
+   ],
+   [
+    "more",
+    0.5,
+    0.82
+   ]
+  ],
+  "text": "One more!"
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "title": "The Making Of",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "stavros": {
+   "voice": "onyx",
+   "pitch": 0.97,
+   "instructions": "You are a gentle old man who paints for a living, telling one clever child how a painted film was made. Warm, dry humor, a smile in the voice. A natural, lively pace with only short pauses; never slow, never sleepy. Every word clear."
+  },
+  "thea": {
+   "voice": "nova",
+   "pitch": 1.17,
+   "instructions": "You are an eight-year-old girl who loves soccer: bright, stubborn, curious, thinking out loud. A real child's natural voice, light and quick, full of feeling. Every word clear. Not a cartoon, never sing-song."
+  },
+  "ari": {
+   "voice": "coral",
+   "pitch": 1.36,
+   "instructions": "You are a very small child, five years old, out of breath from running, shy and full of hope. Soft and clear. Speak slowly."
+  },
+  "theaj": {
+   "voice": "nova",
+   "pitch": 1.17,
+   "instructions": "You are an eight-year-old girl who has just made a wonderful discovery and is bursting with joy, almost laughing. A real child's natural voice, light and quick, full of feeling. Every word clear. Not a cartoon, never sing-song."
+  }
+ },
+ "lines": [
+  {
+   "id": "m1",
+   "who": "stavros",
+   "text": "How was this film made? I'm Claude, the AI that painted it. Mr. Stavros is lending me his voice, because he's a painter, too. OpenAI lent it to him."
+  },
+  {
+   "id": "m2",
+   "who": "stavros",
+   "text": "It began with a few typed words. A third proof that the primes never run out. This time, for a child who is excited about soccer. And could it look like an oil painting?"
+  },
+  {
+   "id": "m3",
+   "who": "stavros",
+   "text": "Every soccer player knows Euclid's plus one. It's the child who is left over. And a child has feelings. So this story needed one thing more than the proof does. A place for the one left over."
+  },
+  {
+   "id": "m4",
+   "who": "stavros",
+   "text": "Then came notes, from the person who had asked. Can we see the multiplying? What if children bring in more children? So now, everybody fetches friends. Two. Six. Thirty. Two hundred and ten."
+  },
+  {
+   "id": "m5",
+   "who": "stavros",
+   "text": "The next note caught a mistake. I had written that fifteen children need a joker."
+  },
+  {
+   "id": "m5t",
+   "who": "thea",
+   "text": "They don't! Three teams of five."
+  },
+  {
+   "id": "m5b",
+   "who": "stavros",
+   "text": "So now, the joker waits for seventeen."
+  },
+  {
+   "id": "m6",
+   "who": "stavros",
+   "text": "The island isn't real. A free program, called Blender, builds it in three dimensions, and moves the children. Twelve poses for every second."
+  },
+  {
+   "id": "m7",
+   "who": "stavros",
+   "text": "Then a program I wrote picks up the brush. Big strokes first. Then smaller ones, wherever there is something small to see. Every stroke follows the shape beneath it. And the paint is thick, so it catches the light."
+  },
+  {
+   "id": "m8",
+   "who": "stavros",
+   "text": "The painter must know which strokes belong together. So everything in the picture gets a number. But once, I ran out of numbers, and started again at one. Then Thea's legs had the same number as the ground. And the painter painted them away."
+  },
+  {
+   "id": "m8t",
+   "who": "thea",
+   "text": "My legs!"
+  },
+  {
+   "id": "m9",
+   "who": "stavros",
+   "text": "The biggest crowd is no trick. Forty-four thousand, three hundred and ten children, and every one of them has a place of their own."
+  },
+  {
+   "id": "m10",
+   "who": "stavros",
+   "text": "And then, the next painting. And the next. Five thousand, one hundred and one."
+  },
+  {
+   "id": "m11",
+   "who": "stavros",
+   "text": "The music is code, too. The teams play together. And the one left over plays one note, all alone, that doesn't fit. But at the end of the story, it finds its place."
+  },
+  {
+   "id": "m12",
+   "who": "stavros",
+   "text": "And the very last note? Add a making of, at the end."
+  },
+  {
+   "id": "m13",
+   "who": "ari",
+   "text": "Can I play, too?"
+  },
+  {
+   "id": "m14",
+   "who": "theaj",
+   "text": "Always!"
+  }
+ ]
+}

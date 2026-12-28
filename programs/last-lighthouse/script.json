@@ -1,0 +1,363 @@
+{
+ "title": "The Last Lighthouse",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "kit": {
+   "voice": "nova",
+   "pitch": 1.07,
+   "instructions": "You are a clever, cheeky eleven-year-old who works in space, telling a friend about the best and worst day of your life. A real child's natural voice, quick and lively, with dry humor and secret pride. Move along; only short pauses. Every word clear. Not a cartoon, never sing-song."
+  },
+  "kits": {
+   "voice": "nova",
+   "pitch": 1.07,
+   "instructions": "You are a clever eleven-year-old in the middle of an adventure, talking out loud to somebody right next to you. Real feeling, urgent and quick, a natural child's voice. Every word clear. Not a cartoon."
+  },
+  "kith": {
+   "voice": "nova",
+   "pitch": 1.07,
+   "instructions": "You are a clever eleven-year-old telling a crowd to imagine something enormous. Hushed, slow at first, growing with excitement, full of awe. Every word clear."
+  },
+  "tock": {
+   "voice": "echo",
+   "pitch": 1.04,
+   "instructions": "You are a small, polite, extremely literal counting robot. Even, precise, level voice, no emotion at all, but each word clear and separate. Dry and very slightly pleased with yourself."
+  },
+  "keeper": {
+   "voice": "onyx",
+   "pitch": 0.9,
+   "instructions": "You are an ancient, enormous, kindly alien, the head of all the lighthouse builders, with a big mustache. Deep, booming, warm, grand and a little tired. A jolly public speech. Every word clear."
+  },
+  "keepq": {
+   "voice": "onyx",
+   "pitch": 0.9,
+   "instructions": "You are an ancient, enormous, kindly alien, very quiet now, almost whispering. Deep, warm, slow, tired and full of wonder. Every word clear."
+  }
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "who": "kit",
+   "text": "This is the story of how I ruined the biggest party in the galaxy."
+  },
+  {
+   "id": "a2",
+   "who": "kit",
+   "text": "I'm not even sorry."
+  },
+  {
+   "id": "b1",
+   "who": "kit",
+   "text": "Between our galaxy and the next big one, there's a place called the Long Dark. Two and a half million light-years of nothing at all."
+  },
+  {
+   "id": "b2",
+   "who": "kit",
+   "text": "Ships cross it in jumps. One jump on every beat of the clock."
+  },
+  {
+   "id": "b3",
+   "who": "tock",
+   "text": "One. Two. Three. Four."
+  },
+  {
+   "id": "b4",
+   "who": "kit",
+   "text": "And on every single beat, you need a light to steer by. One dark beat, and nobody ever sees you again."
+  },
+  {
+   "id": "b5",
+   "who": "kit",
+   "text": "So we build lighthouses."
+  },
+  {
+   "id": "b6",
+   "who": "kit",
+   "text": "I'm Kit. I'm the youngest lamplighter there has ever been. And this is Tock. Tock counts things."
+  },
+  {
+   "id": "b7",
+   "who": "tock",
+   "text": "I count everything. Kit has blinked four hundred and six times since breakfast."
+  },
+  {
+   "id": "c1",
+   "who": "kit",
+   "text": "Every lighthouse has a number. This is number three, and this is how it counts."
+  },
+  {
+   "id": "c2",
+   "who": "tock",
+   "text": "One, two, flash. One, two, flash. One, two, flash."
+  },
+  {
+   "id": "c3",
+   "who": "kit",
+   "text": "So it flashes on beat three, and six, and nine, and it keeps on going forever."
+  },
+  {
+   "id": "c4",
+   "who": "kit",
+   "text": "There's only one rule. No lighthouse can flash on two beats in a row. After a flash, the lamp has to rest for at least one beat. Remember that bit. It's going to cause a lot of trouble."
+  },
+  {
+   "id": "d1",
+   "who": "kit",
+   "text": "Long ago, the first lamplighters set off into the Dark. Beat one was easy. Home was still right behind them."
+  },
+  {
+   "id": "d2",
+   "who": "kit",
+   "text": "Beat two was dark. So they stopped the clock, and they built a lighthouse. Number two. It flashes on two, four, six, eight, and so on."
+  },
+  {
+   "id": "d3",
+   "who": "kit",
+   "text": "Beat three was dark. So they built number three."
+  },
+  {
+   "id": "d4",
+   "who": "kit",
+   "text": "Beat four? Number two had already lit it. Nothing to build."
+  },
+  {
+   "id": "d5",
+   "who": "kit",
+   "text": "Five was dark, so, lighthouse. Six got two flashes at once, from two and from three. Seven was dark. Lighthouse! Eight, nine, ten: lit, lit, lit. And eleven was dark."
+  },
+  {
+   "id": "d6",
+   "who": "kit",
+   "text": "See how it works? You only build a lighthouse where no other lighthouse is shining. Two, three, five, seven, eleven, thirteen. People on Earth have a name for those numbers. They call them primes."
+  },
+  {
+   "id": "e1",
+   "who": "kit",
+   "text": "The lamplighters kept going for years and years. And the farther they went, the more lighthouses there already were, and the fewer dark beats they found."
+  },
+  {
+   "id": "e2",
+   "who": "kit",
+   "text": "Then, after number one thousand three hundred and twenty-seven, the dark beats stopped. Ten beats in a row, all lit. Twenty beats. Thirty-three!"
+  },
+  {
+   "id": "e3",
+   "who": "kit",
+   "text": "And the Grand Keeper put down his hammer. The Grand Keeper has three eyes and an enormous mustache, and he'd been building lighthouses since before my grandmother was born."
+  },
+  {
+   "id": "e4",
+   "who": "keeper",
+   "text": "Finished! Two hundred and seventeen lighthouses, and we shall never need another. From here to forever, every beat is lit!"
+  },
+  {
+   "id": "e5",
+   "who": "kit",
+   "text": "Everybody cheered. Ten thousand ships got ready to cross. Somebody baked a cake as big as a moon."
+  },
+  {
+   "id": "e6",
+   "who": "kit",
+   "text": "And I had a horrible thought. Thirty-three beats isn't forever. How does he know?"
+  },
+  {
+   "id": "f1",
+   "who": "kit",
+   "text": "So Tock and I went looking for a dark beat. And we started small."
+  },
+  {
+   "id": "f2",
+   "who": "kits",
+   "text": "Let's pretend there are only three lighthouses. Two, three, and five. Which beats are dark?"
+  },
+  {
+   "id": "f3",
+   "who": "tock",
+   "text": "Seven is dark."
+  },
+  {
+   "id": "f4",
+   "who": "kit",
+   "text": "All right, that was easy. But with two hundred and seventeen lighthouses, you can't just look. I needed a trick that works every time."
+  },
+  {
+   "id": "f5",
+   "who": "kit",
+   "text": "So I turned the question upside down. Never mind when it's dark. When do they all flash at once?"
+  },
+  {
+   "id": "f6",
+   "who": "kit",
+   "text": "Two times three times five is thirty. Count up in twos, and you land on thirty. Count in threes, and you land on thirty. Count in fives: thirty. So on beat thirty, every single one of them flashes."
+  },
+  {
+   "id": "f7",
+   "who": "kits",
+   "text": "And then... Tock. They've all just flashed. So on the next beat, they all have to rest!"
+  },
+  {
+   "id": "f8",
+   "who": "tock",
+   "text": "Thirty-one. Dark."
+  },
+  {
+   "id": "f9",
+   "who": "kit",
+   "text": "The dark was hiding right behind the brightest flash of all."
+  },
+  {
+   "id": "g1",
+   "who": "kit",
+   "text": "We tried it with six lighthouses. Two times three times five times seven times eleven times thirteen is thirty thousand and thirty. They all flash together. And one beat later..."
+  },
+  {
+   "id": "g2",
+   "who": "tock",
+   "text": "Thirty thousand and thirty-one. I see a light."
+  },
+  {
+   "id": "g3",
+   "who": "kits",
+   "text": "What? You can't! They're all resting!"
+  },
+  {
+   "id": "g4",
+   "who": "tock",
+   "text": "I see two lights. Number fifty-nine, and number five hundred and nine."
+  },
+  {
+   "id": "g5",
+   "who": "kits",
+   "text": "But those two aren't on my list. Oh. Oh! They aren't on my list!"
+  },
+  {
+   "id": "g6",
+   "who": "kit",
+   "text": "And that's the whole secret. One beat after the big flash, every lighthouse on your list is resting. So either it's dark, and somebody has to build a new one, or there's a light out there that was never on your list. Either way, your list is missing a lighthouse. Any list. Every list."
+  },
+  {
+   "id": "h1",
+   "who": "kits",
+   "text": "Stop! Stop the party! Don't let the ships go!"
+  },
+  {
+   "id": "h2",
+   "who": "keeper",
+   "text": "Little one, we have searched and searched. Where is this dark beat of yours?"
+  },
+  {
+   "id": "h3",
+   "who": "kits",
+   "text": "I know exactly where it is. Multiply all your lighthouses together. Two times three times five times seven, all the way up to one thousand three hundred and twenty-seven. And then go one beat more."
+  },
+  {
+   "id": "h4",
+   "who": "tock",
+   "text": "That number has five hundred and sixty-six digits."
+  },
+  {
+   "id": "h5",
+   "who": "keeper",
+   "text": "Five hundred and... No ship could ever get that far! Not before the last star burns out!"
+  },
+  {
+   "id": "h6",
+   "who": "kits",
+   "text": "We don't need a ship. We can get there just by thinking."
+  },
+  {
+   "id": "i1",
+   "who": "kith",
+   "text": "Listen. The count gets closer, and closer. Two hundred and seventeen lighthouses, all coming round together. And on that one beat, every lighthouse you ever built... flashes."
+  },
+  {
+   "id": "i2",
+   "who": "keepq",
+   "text": "And now they are all resting."
+  },
+  {
+   "id": "i3",
+   "who": "tock",
+   "text": "It is dark."
+  },
+  {
+   "id": "i4",
+   "who": "keeper",
+   "text": "Then I will build one more. Two hundred and eighteen! And then we'll be finished."
+  },
+  {
+   "id": "i5",
+   "who": "kits",
+   "text": "Put it on the list, then. And multiply again."
+  },
+  {
+   "id": "i6",
+   "who": "keeper",
+   "text": "Another one!"
+  },
+  {
+   "id": "i7",
+   "who": "kits",
+   "text": "Multiply again."
+  },
+  {
+   "id": "i8",
+   "who": "keepq",
+   "text": "However many I build..."
+  },
+  {
+   "id": "i9",
+   "who": "kits",
+   "text": "There's always one missing. There isn't a last lighthouse. There never will be."
+  },
+  {
+   "id": "j1",
+   "who": "kit",
+   "text": "I thought he'd be angry. But he just looked out at the Long Dark for a long time, with all three eyes."
+  },
+  {
+   "id": "j2",
+   "who": "keepq",
+   "text": "I only wanted to finish it, so that I could go home."
+  },
+  {
+   "id": "j3",
+   "who": "kits",
+   "text": "You can go home. It doesn't have to be finished. It just has to be somebody else's turn."
+  },
+  {
+   "id": "j4",
+   "who": "kit",
+   "text": "So he gave me the hammer. And the ships did cross the Dark, with lamplighters flying out in front."
+  },
+  {
+   "id": "j5",
+   "who": "kit",
+   "text": "And do you know what? After those thirty-three bright beats, the very next one, the very next one, was dark."
+  },
+  {
+   "id": "j6",
+   "who": "kit",
+   "text": "So I built a lighthouse. Number one thousand three hundred and sixty-one. That one's mine."
+  },
+  {
+   "id": "k1",
+   "who": "kit",
+   "text": "I wasn't the first to think of it. Two thousand three hundred years ago, on Earth, a man named Euclid proved that the primes never run out. He had no spaceship and no computer. He just thought about it."
+  },
+  {
+   "id": "k2",
+   "who": "kit",
+   "text": "And here's my favorite part. He lived in a city called Alexandria. And at about that time, in that very same city, people built the most famous lighthouse in the world."
+  },
+  {
+   "id": "k3",
+   "who": "kit",
+   "text": "In your time, the biggest prime anyone has found has more than forty-one million digits. And I can tell you something about it without even looking."
+  },
+  {
+   "id": "k4",
+   "who": "kit",
+   "text": "It isn't the last one."
+  }
+ ]
+}

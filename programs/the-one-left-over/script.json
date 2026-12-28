@@ -1,0 +1,466 @@
+{
+ "title": "The One Left Over",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "teller": {
+   "voice": "ash",
+   "instructions": "You are a wonderful storyteller who loves soccer, telling a true-feeling story to one eager eight-year-old. Warm, playful, lively, a twinkle in the voice, like the kindest sports commentator on a summer evening. Natural pace, clear words, real feeling."
+  },
+  "hush": {
+   "voice": "ash",
+   "instructions": "You are a wonderful storyteller who loves soccer, at the quietest, most wondering moment of the story, talking to one eight-year-old. Soft, close, full of awe and tenderness. Clear words."
+  },
+  "thea": {
+   "voice": "nova",
+   "pitch": 1.17,
+   "instructions": "You are an eight-year-old girl who loves soccer: bright, stubborn, curious, thinking out loud. A real child's natural voice, light and quick, full of feeling. Every word clear. Not a cartoon, never sing-song."
+  },
+  "theaj": {
+   "voice": "nova",
+   "pitch": 1.17,
+   "instructions": "You are an eight-year-old girl who has just made a wonderful discovery and is bursting with joy, almost laughing. A real child's natural voice, light and quick, full of feeling. Every word clear. Not a cartoon, never sing-song."
+  },
+  "niko": {
+   "voice": "verse",
+   "pitch": 1.24,
+   "instructions": "You are a ten-year-old boy, the captain with the whistle on a village soccer field: brisk, cheerful, a bit bossy, but kind. A real child's natural voice, light and quick, full of feeling. Every word clear. Not a cartoon, never sing-song."
+  },
+  "stavros": {
+   "voice": "onyx",
+   "pitch": 0.97,
+   "instructions": "You are a gentle old man who has looked after a village soccer field for fifty years. Slow, warm, dry humor, a smile in the voice, patient with children. Every word clear."
+  },
+  "ari": {
+   "voice": "coral",
+   "pitch": 1.36,
+   "instructions": "You are a very small child, five years old, out of breath from running, shy and full of hope. Soft and clear. Speak slowly."
+  },
+  "pim": {
+   "voice": "nova",
+   "pitch": 1.34,
+   "instructions": "You are a very small child, five years old, out of breath from running, shy and full of hope. Soft and clear. Speak slowly."
+  }
+ },
+ "lines": [
+  {
+   "id": "a1",
+   "who": "teller",
+   "text": "This is the story of a girl who loved soccer, and who was always the one left over."
+  },
+  {
+   "id": "a2",
+   "who": "teller",
+   "text": "Thea lived in the highest house on the island, at the very top of all the steps."
+  },
+  {
+   "id": "a3",
+   "who": "teller",
+   "text": "That's a fine place to live, unless you love soccer. The field is at the bottom."
+  },
+  {
+   "id": "a4",
+   "who": "teller",
+   "text": "So Thea always came last."
+  },
+  {
+   "id": "a5",
+   "who": "teller",
+   "text": "And on that field, there was a rule. Niko had painted it on the wall himself."
+  },
+  {
+   "id": "a6",
+   "who": "niko",
+   "text": "Equal teams! Nobody left over!"
+  },
+  {
+   "id": "b1",
+   "who": "teller",
+   "text": "Twelve children were waiting. Twelve is a lovely number."
+  },
+  {
+   "id": "b2",
+   "who": "teller",
+   "text": "Two teams of six. Three teams of four. Four teams of three. And nobody left over!"
+  },
+  {
+   "id": "b3",
+   "who": "teller",
+   "text": "Then Thea ran in, all out of breath. And now there were thirteen."
+  },
+  {
+   "id": "b4",
+   "who": "niko",
+   "text": "Teams of six!"
+  },
+  {
+   "id": "b5",
+   "who": "teller",
+   "text": "One left over."
+  },
+  {
+   "id": "b6",
+   "who": "niko",
+   "text": "Teams of four!"
+  },
+  {
+   "id": "b7",
+   "who": "teller",
+   "text": "One left over."
+  },
+  {
+   "id": "b8",
+   "who": "niko",
+   "text": "Teams of three!"
+  },
+  {
+   "id": "b9",
+   "who": "teller",
+   "text": "One left over."
+  },
+  {
+   "id": "b10",
+   "who": "niko",
+   "text": "Teams of five?"
+  },
+  {
+   "id": "b11",
+   "who": "teller",
+   "text": "Three left over. That was worse."
+  },
+  {
+   "id": "b12",
+   "who": "teller",
+   "text": "And because Thea had come last, the one left over was Thea."
+  },
+  {
+   "id": "b13",
+   "who": "niko",
+   "text": "Sorry, Thea. It's the rule."
+  },
+  {
+   "id": "c1",
+   "who": "hush",
+   "text": "But if you can't play, you can still think."
+  },
+  {
+   "id": "c2",
+   "who": "teller",
+   "text": "Which numbers make equal teams, Thea wondered. And which ones never do?"
+  },
+  {
+   "id": "c3",
+   "who": "thea",
+   "text": "Four does. Two and two. Six does. Eight, nine, ten, and twelve."
+  },
+  {
+   "id": "c4",
+   "who": "thea",
+   "text": "But two, three, five, seven, eleven, and thirteen only make one big team. And then there's nobody to play against!"
+  },
+  {
+   "id": "c5",
+   "who": "teller",
+   "text": "She called them one-team numbers. And she didn't like them one bit."
+  },
+  {
+   "id": "c6",
+   "who": "teller",
+   "text": "Mr. Stavros was painting the white lines. He had painted them for fifty years, and he liked a good question."
+  },
+  {
+   "id": "c7",
+   "who": "thea",
+   "text": "Mr. Stavros? The one-team numbers get rarer. Maybe they run out!"
+  },
+  {
+   "id": "c8",
+   "who": "thea",
+   "text": "Then, once there were enough of us, every number would make equal teams. And nobody would ever be left over again!"
+  },
+  {
+   "id": "c9",
+   "who": "stavros",
+   "text": "That would be wonderful. Shall we test it?"
+  },
+  {
+   "id": "d1",
+   "who": "stavros",
+   "text": "Suppose your list ends. Suppose two, three, five, and seven are all the one-team numbers there are."
+  },
+  {
+   "id": "d2",
+   "who": "thea",
+   "text": "Then every crowd makes teams of two, or three, or five, or seven. Because if a team can still be split, I just split it again."
+  },
+  {
+   "id": "d3",
+   "who": "stavros",
+   "text": "Good. Now let's invite a crowd that fits all four. Close your eyes, and start with two."
+  },
+  {
+   "id": "d4",
+   "who": "thea",
+   "text": "Two children. And each of them fetches two friends."
+  },
+  {
+   "id": "d5",
+   "who": "thea",
+   "text": "That makes two threes. Six!"
+  },
+  {
+   "id": "d6",
+   "who": "stavros",
+   "text": "Now each of the six fetches four friends."
+  },
+  {
+   "id": "d7",
+   "who": "thea",
+   "text": "Six fives. Thirty!"
+  },
+  {
+   "id": "d8",
+   "who": "stavros",
+   "text": "And each of the thirty fetches six."
+  },
+  {
+   "id": "d9",
+   "who": "theaj",
+   "text": "Thirty sevens! That's two hundred and ten!"
+  },
+  {
+   "id": "d10",
+   "who": "teller",
+   "text": "That's all multiplying is. Everybody brings friends. Two, times three, times five, times seven."
+  },
+  {
+   "id": "d11",
+   "who": "thea",
+   "text": "And they're in teams of seven already!"
+  },
+  {
+   "id": "d12",
+   "who": "stavros",
+   "text": "Whoever comes last makes the teams. Let the fives come last, and they come in teams of five."
+  },
+  {
+   "id": "d13",
+   "who": "theaj",
+   "text": "Teams of three! Teams of two! It always works!"
+  },
+  {
+   "id": "d14",
+   "who": "teller",
+   "text": "Nobody, nobody left over. The whole stadium cheered."
+  },
+  {
+   "id": "d15",
+   "who": "hush",
+   "text": "And then, very quietly, the gate opened."
+  },
+  {
+   "id": "d16",
+   "who": "ari",
+   "text": "Can I play, too?"
+  },
+  {
+   "id": "e1",
+   "who": "hush",
+   "text": "Two hundred and eleven."
+  },
+  {
+   "id": "e2",
+   "who": "thea",
+   "text": "Teams of two!"
+  },
+  {
+   "id": "e3",
+   "who": "teller",
+   "text": "One left over."
+  },
+  {
+   "id": "e4",
+   "who": "thea",
+   "text": "Teams of three! Teams of five!"
+  },
+  {
+   "id": "e5",
+   "who": "teller",
+   "text": "One left over. One left over."
+  },
+  {
+   "id": "e6",
+   "who": "thea",
+   "text": "Teams of seven?"
+  },
+  {
+   "id": "e7",
+   "who": "hush",
+   "text": "One left over. It was the same child every time. And Thea knew just how that felt."
+  },
+  {
+   "id": "e8",
+   "who": "thea",
+   "text": "But one of them had to work! So there's a one-team number that isn't on my list."
+  },
+  {
+   "id": "e9",
+   "who": "stavros",
+   "text": "There is. Two hundred and eleven is one itself."
+  },
+  {
+   "id": "e10",
+   "who": "thea",
+   "text": "Then I'll put it on the list! Two, three, five, seven, and two hundred and eleven."
+  },
+  {
+   "id": "e11",
+   "who": "teller",
+   "text": "So each of the two hundred and ten fetched two hundred and ten friends."
+  },
+  {
+   "id": "e12",
+   "who": "teller",
+   "text": "Forty-four thousand, three hundred and ten children. All the teams came out even, and the cheer was like the sea."
+  },
+  {
+   "id": "e13",
+   "who": "hush",
+   "text": "And the gate opened."
+  },
+  {
+   "id": "e14",
+   "who": "pim",
+   "text": "Can I play, too?"
+  },
+  {
+   "id": "e15",
+   "who": "theaj",
+   "text": "One left over! Twos, threes, fives, sevens, two hundred and elevens. Always one left over!"
+  },
+  {
+   "id": "e16",
+   "who": "stavros",
+   "text": "This crowd does make equal teams, you know. Teams of seventy-three."
+  },
+  {
+   "id": "e17",
+   "who": "theaj",
+   "text": "But seventy-three isn't on my list, either!"
+  },
+  {
+   "id": "f0",
+   "who": "hush",
+   "text": "When Thea opened her eyes, the others had gone home, and the first stars were out."
+  },
+  {
+   "id": "f1",
+   "who": "thea",
+   "text": "So it doesn't matter how long my list is. I multiply it all together, and everybody fits."
+  },
+  {
+   "id": "f2",
+   "who": "thea",
+   "text": "Then one more child comes in, and nothing on my list works. So there's always another one-team number."
+  },
+  {
+   "id": "f3",
+   "who": "thea",
+   "text": "They never run out."
+  },
+  {
+   "id": "f4",
+   "who": "hush",
+   "text": "It was the opposite of what she had hoped for. And it was the best thing she had ever found out."
+  },
+  {
+   "id": "f5",
+   "who": "stavros",
+   "text": "And look who showed you. The one left over."
+  },
+  {
+   "id": "g1",
+   "who": "teller",
+   "text": "The next evening, there were thirteen again."
+  },
+  {
+   "id": "g2",
+   "who": "niko",
+   "text": "Sorry, Thea."
+  },
+  {
+   "id": "g3",
+   "who": "thea",
+   "text": "The numbers won't ever change, Niko. I checked. So let's change the rule."
+  },
+  {
+   "id": "g4",
+   "who": "thea",
+   "text": "Two teams of six, and one joker. The joker plays for whichever team has the ball."
+  },
+  {
+   "id": "g5",
+   "who": "teller",
+   "text": "Red for one team, and blue for the other. And the only yellow shirt on the island was Thea's."
+  },
+  {
+   "id": "g6",
+   "who": "teller",
+   "text": "Niko thought about it. Then he blew the whistle."
+  },
+  {
+   "id": "g7",
+   "who": "teller",
+   "text": "When red had the ball, Thea was red. When blue had the ball, Thea was blue. She had never run so much in her life."
+  },
+  {
+   "id": "g8",
+   "who": "teller",
+   "text": "And Niko painted out half of his rule."
+  },
+  {
+   "id": "g9",
+   "who": "ari",
+   "text": "Can I play, too?"
+  },
+  {
+   "id": "g10",
+   "who": "theaj",
+   "text": "Fourteen! Two teams of seven."
+  },
+  {
+   "id": "g11",
+   "who": "niko",
+   "text": "And when the next one comes?"
+  },
+  {
+   "id": "g12",
+   "who": "thea",
+   "text": "Fifteen. Three teams of five. Sixteen. Two teams of eight. Seventeen..."
+  },
+  {
+   "id": "g13",
+   "who": "theaj",
+   "text": "Then we'll need a joker again!"
+  },
+  {
+   "id": "g14",
+   "who": "teller",
+   "text": "And since the one-team numbers never run out, there will always be a place for one."
+  },
+  {
+   "id": "h1",
+   "who": "hush",
+   "text": "More than two thousand years ago, a Greek named Euclid wrote this proof down. Grown-ups call the one-team numbers prime numbers."
+  },
+  {
+   "id": "h2",
+   "who": "teller",
+   "text": "The Greeks had a ball game, too, with two teams, and a line across the middle."
+  },
+  {
+   "id": "h3",
+   "who": "teller",
+   "text": "But nobody wrote down what they did with the one left over."
+  }
+ ]
+}

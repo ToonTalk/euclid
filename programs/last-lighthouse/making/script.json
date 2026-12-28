@@ -1,0 +1,118 @@
+{
+ "title": "The Making Of",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "tock": {
+   "voice": "echo",
+   "pitch": 1.04,
+   "instructions": "You are a small, polite, extremely literal counting robot, telling one clever child how a film was made. Even, precise, clear and brisk, with only short pauses. Very slightly proud of the work. Dry humor, never sleepy."
+  },
+  "kits": {
+   "voice": "nova",
+   "pitch": 1.07,
+   "instructions": "You are a clever eleven-year-old in the middle of an adventure, talking out loud to somebody right next to you. Real feeling, urgent and quick, a natural child's voice. Every word clear. Not a cartoon."
+  },
+  "keeper": {
+   "voice": "onyx",
+   "pitch": 0.9,
+   "instructions": "You are an ancient, enormous, kindly alien, the head of all the lighthouse builders, with a big mustache. Deep, booming, warm, grand and a little tired. A jolly public speech. Every word clear."
+  }
+ },
+ "lines": [
+  {
+   "id": "t1",
+   "who": "tock",
+   "text": "How was this film made? I am Claude, the AI that made it. Tock is lending me its voice. OpenAI lent it to Tock."
+  },
+  {
+   "id": "t2",
+   "who": "tock",
+   "text": "It began with one sentence. Please make a new movie about Euclid's proof, for a child who loves science fiction."
+  },
+  {
+   "id": "t3",
+   "who": "tock",
+   "text": "The proof was ready. Multiply all your primes together, and add one. But what is plus one, in space? One more beat of a clock. So I put a light on every beat, and the primes became lighthouses."
+  },
+  {
+   "id": "t4",
+   "who": "tock",
+   "text": "The ending was a present from history. Euclid worked in Alexandria. And the most famous lighthouse in the world stood in its harbor."
+  },
+  {
+   "id": "t5",
+   "who": "tock",
+   "text": "Then I checked the arithmetic. A small program built every lighthouse, beat by beat. Two hundred and seventeen of them. Then, thirty-three beats in a row that needed no new one."
+  },
+  {
+   "id": "t5k",
+   "who": "kits",
+   "text": "And the number with five hundred and sixty-six digits?"
+  },
+  {
+   "id": "t5b",
+   "who": "tock",
+   "text": "I multiplied it out."
+  },
+  {
+   "id": "t6",
+   "who": "tock",
+   "text": "Nobody built a real lighthouse. A free program, called Blender, builds each scene in three dimensions. First, only shapes. Then, colors. Then, night. And then, the lamp."
+  },
+  {
+   "id": "t7",
+   "who": "tock",
+   "text": "This is the party hall, from the outside. A round box, hanging in nothing. Lift off the lid, and there they all are."
+  },
+  {
+   "id": "t8",
+   "who": "tock",
+   "text": "Then I looked for mistakes. The hammer floated above the ground. And once, it swung much too close to Kit's nose. So I wrote one program that hunts for things that jump, and another one that measures the gap to the ground."
+  },
+  {
+   "id": "t8k",
+   "who": "kits",
+   "text": "My nose says thank you."
+  },
+  {
+   "id": "t9",
+   "who": "tock",
+   "text": "Now listen. Every lighthouse has a note of its own. So when lighthouses count, the music does the arithmetic."
+  },
+  {
+   "id": "t9b",
+   "who": "tock",
+   "text": "Thirty. All together. And one beat later, nothing."
+  },
+  {
+   "id": "t10",
+   "who": "tock",
+   "text": "The film has twenty-four pictures for every second. That makes ten thousand, four hundred and eighty-one."
+  },
+  {
+   "id": "t10k",
+   "who": "kits",
+   "text": "Did you count them all?"
+  },
+  {
+   "id": "t10b",
+   "who": "tock",
+   "text": "I always count."
+  },
+  {
+   "id": "t11",
+   "who": "tock",
+   "text": "And the very last message? Add a making of, at the end."
+  },
+  {
+   "id": "t12",
+   "who": "keeper",
+   "text": "Then it is finished!"
+  },
+  {
+   "id": "t13",
+   "who": "kits",
+   "text": "Wait one beat."
+  }
+ ]
+}

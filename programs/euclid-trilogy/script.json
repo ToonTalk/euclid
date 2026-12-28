@@ -1,0 +1,51 @@
+{
+ "title": "Three stories, one proof",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "teller": {
+   "voice": "ash",
+   "instructions": "You are a wonderful storyteller who loves soccer, telling a true-feeling story to one eager eight-year-old. Warm, playful, lively, a twinkle in the voice, like the kindest sports commentator on a summer evening. Natural pace, clear words, real feeling."
+  },
+  "hush": {
+   "voice": "ash",
+   "instructions": "You are a wonderful storyteller who loves soccer, at the quietest, most wondering moment of the story, talking to one eight-year-old. Soft, close, full of awe and tenderness. Clear words."
+  }
+ },
+ "lines": [
+  {
+   "id": "x1",
+   "who": "hush",
+   "text": "Do the prime numbers ever run out?"
+  },
+  {
+   "id": "x2",
+   "who": "teller",
+   "text": "More than two thousand years ago, Euclid wrote down the answer."
+  },
+  {
+   "id": "x3",
+   "who": "teller",
+   "text": "You can find it with pebbles."
+  },
+  {
+   "id": "x4",
+   "who": "teller",
+   "text": "You can find it with lighthouses."
+  },
+  {
+   "id": "x5",
+   "who": "teller",
+   "text": "You can even find it with a soccer ball."
+  },
+  {
+   "id": "x6",
+   "who": "teller",
+   "text": "Three stories."
+  },
+  {
+   "id": "x7",
+   "who": "hush",
+   "text": "One beautiful proof."
+  }
+ ]
+}

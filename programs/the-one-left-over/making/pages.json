@@ -1,0 +1,264 @@
+{
+"title": [
+[
+"The Making Of",
+0.27,
+0,
+1.76,
+"b"
+],
+[
+"The One Left Over",
+0.5,
+0,
+1.4,
+"b"
+],
+[
+"painted in code",
+0.235,
+-0.96,
+0.86,
+"b"
+],
+[
+"by Claude, an AI",
+0.235,
+-0.96,
+0.58,
+"b"
+],
+[
+"voices by OpenAI",
+0.235,
+-0.96,
+0.24,
+"b"
+]
+],
+"words": [
+[
+"“Let’s make a third Euclid proof video.",
+0.25,
+0,
+1.62,
+"b"
+],
+[
+"This one for a child who is excited",
+0.25,
+0,
+1.27,
+"b"
+],
+[
+"about soccer. Can you make it look",
+0.25,
+0,
+0.92,
+"b"
+],
+[
+"like oil painted animation?”",
+0.25,
+0,
+0.57,
+"b"
+]
+],
+"see": [
+[
+"“Can we see the multiplying?",
+0.25,
+0,
+1.7,
+"b"
+],
+[
+"Children could bring in more children.”",
+0.25,
+0,
+1.36,
+"b"
+],
+[
+"2",
+0.36,
+-1.34,
+0.36,
+"b"
+],
+[
+"6",
+0.36,
+-0.447,
+0.36,
+"b"
+],
+[
+"30",
+0.36,
+0.447,
+0.36,
+"b"
+],
+[
+"210",
+0.36,
+1.34,
+0.36,
+"b"
+]
+],
+"fifteen": [
+[
+"15 = 7 + 7 + 1 joker",
+0.32,
+-0.8,
+1.45,
+"b"
+]
+],
+"fifteen2": [
+[
+"15 = 5 + 5 + 5",
+0.32,
+-0.8,
+1.45,
+"b"
+],
+[
+"17 = 8 + 8 + 1",
+0.32,
+-0.8,
+0.95,
+"b"
+],
+[
+"one joker",
+0.24,
+-0.42,
+0.62,
+"y"
+]
+],
+"list": [
+[
+"The notes, in short",
+0.27,
+-1.72,
+1.78,
+"b",
+"l"
+],
+[
+"•  The proof once more, for a child excited about soccer.",
+0.185,
+-1.72,
+1.49,
+"b",
+"l"
+],
+[
+"•  Make it look like an oil painting.",
+0.185,
+-1.72,
+1.285,
+"b",
+"l"
+],
+[
+"•  Show the multiplying: children bring in children.",
+0.185,
+-1.72,
+1.08,
+"b",
+"l"
+],
+[
+"•  Fifteen doesn’t need a joker.",
+0.185,
+-1.72,
+0.875,
+"b",
+"l"
+],
+[
+"•  A trailer and a poster. And one trailer for all three films.",
+0.185,
+-1.72,
+0.67,
+"b",
+"l"
+],
+[
+"•  All of it on the web.",
+0.185,
+-1.72,
+0.4650000000000001,
+"b",
+"l"
+],
+[
+"•  A Making Of, at the end.",
+0.185,
+-1.72,
+0.26,
+"b",
+"l"
+]
+],
+"end": [
+[
+"The One Left Over",
+0.42,
+0,
+1.64,
+"b"
+],
+[
+"An idea by Ken Kahn, who also sent the notes",
+0.215,
+0,
+1.24,
+"b"
+],
+[
+"Story, paintings and music made in code",
+0.185,
+0,
+0.9,
+"b"
+],
+[
+"by Claude, an AI",
+0.185,
+0,
+0.67,
+"b"
+],
+[
+"Voices by OpenAI  ·  Scenes built in Blender",
+0.185,
+0,
+0.44,
+"b"
+],
+[
+"The proof is Euclid’s",
+0.185,
+0,
+0.17,
+"b"
+]
+],
+"music": [
+[
+"one note, all alone",
+0.2,
+0,
+0.28,
+"b"
+]
+]
+}

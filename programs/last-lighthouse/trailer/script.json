@@ -1,0 +1,48 @@
+{
+ "title": "The Last Lighthouse: the trailer",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "kit": {
+   "voice": "nova",
+   "pitch": 1.07,
+   "instructions": "You are a clever, cheeky eleven-year-old who works in space, telling a friend about the best and worst day of your life. A real child's natural voice, quick and lively, with dry humor and secret pride. Move along; only short pauses. Every word clear. Not a cartoon, never sing-song."
+  },
+  "kits": {
+   "voice": "nova",
+   "pitch": 1.07,
+   "instructions": "You are a clever eleven-year-old in the middle of an adventure, talking out loud to somebody right next to you. Real feeling, urgent and quick, a natural child's voice. Every word clear. Not a cartoon."
+  },
+  "tock": {
+   "voice": "echo",
+   "pitch": 1.04,
+   "instructions": "You are a small, polite, extremely literal counting robot. Even, precise, level voice, no emotion at all, but each word clear and separate. Dry and very slightly pleased with yourself."
+  }
+ },
+ "lines": [
+  {
+   "id": "t1",
+   "who": "kit",
+   "text": "Between our galaxy and the next one, there's nothing at all."
+  },
+  {
+   "id": "t2",
+   "who": "kit",
+   "text": "Hundreds of them. So that no beat is ever dark."
+  },
+  {
+   "id": "t3",
+   "who": "kits",
+   "text": "So we went looking for the dark!"
+  },
+  {
+   "id": "t8",
+   "who": "kit",
+   "text": "The Last Lighthouse."
+  },
+  {
+   "id": "t9",
+   "who": "tock",
+   "text": "If there is one."
+  }
+ ]
+}

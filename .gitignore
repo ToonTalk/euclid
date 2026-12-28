@@ -1,0 +1,4 @@
+__pycache__/
+pass.*
+*.log
+*.part.mp4

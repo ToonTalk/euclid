@@ -1,0 +1,30 @@
+"""The poster's scene, built from the film's own people, pebbles and lake: Zuri behind a perfect rectangle, Tau with one more pebble, and a road of pebbles climbing into the stars.
+blender -b --factory-startup -P poster/tools/scene.py -- <height> <samples> <out folder> [k=v ...]"""
+import os, sys
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); sys.path.insert(0, os.path.join(ROOT, 'tools')); A = sys.argv[sys.argv.index('--') + 1:]
+from film import *
+H_, spp, out = int(A[0]), int(A[1]), A[2]; O = dict(u=0.50, lens=30.0, cx=0.0, cy=-1.86, cz=0.98, tz=0.70, shift=0.0, warm=30, face=24, moon=10, pool=12, back=7); O.update({k: float(v) for k, v in (x.split('=') for x in A[3:])})
+W_ = round(H_ / math.sqrt(2)); os.makedirs(out, exist_ok=True); bpy.ops.wm.read_factory_settings(use_empty=True); setup(W_, H_, spp); CL.tick(0, 36 / 27 / H_); fo = CL.outputs(bpy.context.scene, out)
+W = World(); [show(h, False) for h in W.huts]; W.clear(lambda x, y: ((np.abs(x) > 0.62) | (y > 1.1) | (y < -1.05)) & (np.hypot(x - 0.62, y - 0.2) > 0.3)); T_ = 460.0
+for h in bpy.data.objects:          # the hills at dusk: violet, not green
+    if h.type == 'MESH' and h.data.materials and h.data.materials[0] and h.data.materials[0].name.startswith('mountain'): a_ = h.data.attributes['Col']; c_ = np.empty(len(a_.data) * 4, F32); a_.data.foreach_get('color', c_); c_ = c_.reshape(-1, 4); l_ = c_[:, :3].mean(1, keepdims=True); c_[:, :3] = l_ * V(0.86, 0.72, 1.42); a_.data.foreach_set('color', c_.ravel())
+# thirty pebbles, six across and five deep, so perfect that it asks for trouble
+R_ = 0.035; Q = SP * R_ / 0.030; P = np.array([(-0.06 + (i - 2.5) * Q, -0.185 + (2 - j) * Q, 0.0) for j in range(5) for i in range(6)]); G_ = np.random.default_rng(4); P[:, :2] += G_.normal(0, 0.0022, (30, 2)); S = Pebbles('rect', 30, 23, R_); 
+pick_ = np.zeros(30, int); r9 = np.random.default_rng(11)
+for n_ in range(30): bad_ = ({pick_[n_ - 1]} if n_ % 6 else set()) | ({pick_[n_ - 6]} if n_ > 5 else set()) | ({pick_[n_ - 5]} if n_ > 5 and n_ % 6 < 5 else set()); pick_[n_] = r9.choice([c for c in (0, 1, 2, 3, 4, 5, 6) if c not in bad_])          # no two neighbors of one color
+S.tint = STONES[pick_] * r9.uniform(0.92, 1.12, (30, 1)); m_t = S.tint.mean(1, keepdims=True); S.lay(P, np.clip(m_t + (S.tint - m_t) * 1.55, 0.02, 1) * 1.25, 0.10)
+zu, k, hd = Person('zuri'), Person('tau'), held('one', True, 0.038); G = ball(k, hd); wp = V(0.165, 0.02, 0.70)
+act(zu, T_, kneel(-0.235, 0.31, -84, lean=3, head=(0, 20, 5), look=tuple(wp), smile=0.35, joy=0.10, brow=0.85, frown=0.12, stare=1, shut=0.0, L=(0.085, -0.082, 0.415), R=(0.130, 0.072, 0.378), Ld=(-0.25, -1, 0.15), Rd=(-0.25, 1, 0.15), Lp=(-1, 0, 0), Rp=(-1, 0, 0), Lh='rest', Rh='rest'))
+act(k, T_, {**STAND, 'at': (0.43, 0.17, 0), 'yaw': -108, 'lean': 3, 'hip': 0.53, 'fL': (0.05, 0.10, 0.052), 'fR': (-0.04, -0.09, 0.052), 'R': tuple(wp), 'Rw': True, 'Rd': (-0.35, -0.30, 0.85), 'Rp': (0.75, -0.45, 0.40), 'Rh': G, 'Rg': G, 'head': (0, 6, 7), 'look': (0.0, -1.72, 0.90), 'smile': 1.0, 'joy': 0.35, 'brow': 0.8, 'frown': 0.0, 'open': 0.55, 'stare': 1, 'shut': 0.0})
+hold(hd, k.gripR)
+# the road: between the two of them, over the sand and the lake, then up among the stars in one long bend. The part in the sky is laid out as the eye sees it: so far round, so high up, so big
+C0 = V(O['cx'], O['cy'], O['cz']); pts, rs = [], []; q0 = np.asarray(k.gripR, float) - C0; eh, ah = math.degrees(math.asin(q0[2] / np.linalg.norm(q0))), math.degrees(math.atan2(q0[0], q0[1])); print('HAND', round(ah, 1), round(eh, 1))
+KE, KA = [eh, eh + 4.5, 0.5, 4.5, 8.0, 11.0, 14.5, 18.0, 22.0, 27.0, 34.0, 42.0], [ah, 2.2, 2.0, 8.5, 15.5, 18.0, 13.0, 3.0, -4.5, -2.0, 6.0, 10.0]; xe = np.linspace(eh, 42, 2400); xa = np.interp(xe, KE, KA); kn = np.hanning(261); kn /= kn.sum(); xa = np.convolve(np.pad(xa, 130, mode='reflect', reflect_type='odd'), kn, 'valid'); way = lambda e: float(np.interp(e, xe, xa))          # how far round (degrees) at every height: from Tau's hand, over the lake, round the title and on
+e = eh + 2.15
+while e < 40:
+    q = min(1.0, (e - eh) / 42.0); ra = 0.74 * (1 - q) ** 1.7 + 0.165; D_ = 2.35 + 40 * float(ss(-6, 14, e)); D_ = min(D_, 0.80 / math.sin(rad(-e))) if e < -0.6 else D_; aa = rad(way(e)); pts.append(tuple(C0 + D_ * V(math.sin(aa) * math.cos(rad(e)), math.cos(aa) * math.cos(rad(e)), math.sin(rad(e))))); rs.append(D_ * math.tan(rad(ra))); ln = math.hypot((way(e + 0.02) - way(e)) * math.cos(rad(e)), 0.02); e += 2.15 * ra * 0.02 / ln
+N = len(pts); o = Pebbles('road', N, 14, 0.031); o.r = np.array(rs) * np.random.default_rng(2).uniform(0.94, 1.06, N); u_ = ss(0, 40, np.arange(N))[:, None]; o.lay(np.array(pts) - [0, 0, 0], o.tint + (V(0.95, 0.66, 0.30) - o.tint) * (0.45 + 0.45 * u_), 0.25 + 0.75 * u_[:, 0]); print('ROAD', N)
+W.hour('sunset', 'night', O['u'], sky=0.85, star=1.6, az=-34, el=-2, cloud=0.12, top=(0.0035, 0.0085, 0.040), mid=(0.150, 0.070, 0.170), low=(2.1, 0.76, 0.26), haze=(0.17, 0.085, 0.24), wat=(0.006, 0.012, 0.030)); W.time(T_); W.sun.data.energy = 0.0
+f1 = lamp('warm', 'AREA', 0.8, (1.0, 0.70, 0.40), O['warm']); aim(f1, (-1.5, -1.3, 1.25), (0, 0.10, 0.30)); f2 = lamp('face', 'AREA', 1.8, (1.0, 0.80, 0.58), O['face']); aim(f2, (0.75, -1.9, 0.95), (0.1, 0.2, 0.55)); m_ = lamp('moon', 'AREA', 1.6, (0.50, 0.66, 1.0), O['moon']); aim(m_, (1.6, 1.9, 1.9), (0, 0.2, 0.4)); f3 = lamp('pool', 'AREA', 0.5, (1.0, 0.76, 0.46), O['pool']); aim(f3, (-0.25, -0.75, 1.15), (0.0, -0.25, 0)); f4 = lamp('back', 'POINT', 0.15, (1.0, 0.66, 0.34), O['back']); f4.location = (0.10, 0.85, 0.45)
+camera((O['cx'], O['cy'], O['cz']), (O['cx'] * 0.6, 0.2, O['tz']), O['lens'], 9, (0, 0.1, 0.5)); bpy.context.scene.camera.data.shift_y = O['shift']; CL.tick(int(T_ * 24), 36 / bpy.context.scene.camera.data.lens / H_)
+p = os.path.join(out, 'f00000.png'); fo.file_name = 'q0_'; bpy.context.scene.render.filepath = p[:-4] + '.part.png'; bpy.ops.render.render(write_still=True); CL.collect(out, 'q0_', p); print('DONE', W_, H_)

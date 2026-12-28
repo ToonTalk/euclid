@@ -1,0 +1,6 @@
+import sys, os, time; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from crowd import *
+a = sys.argv[sys.argv.index('--') + 1:]; t = time.time()
+if a[0] == 'bake': bpy.ops.wm.read_factory_settings(use_empty=True); [cast_(n, 5200) for n in a[1].split(',')]; print('INFO baked %.0f s' % (time.time() - t)); sys.exit()
+Z = np.load(os.path.join(ROOT, 'cache', 'plan.npz')); setting('stadium'); ready(432, 12); c = Crowd(210); P = np.zeros((210, 3)); P[:, :2] = Z['t7']; g = np.random.default_rng(1); c.go(P, g.uniform(-130, -50, 210), g.integers(0, NP, 210), TEAM[Z['g7'] * 3 % 7]); print('INFO %.1f s' % (time.time() - t)); camera((0, -15, 7.5), (0, 5, 0.3), 28, None); bpy.context.scene.render.filepath = a[1] + '0.png'; bpy.ops.render.render(write_still=True); camera((-2, 0, 1.6), (0, 5, 0.7), 40, None); bpy.context.scene.render.filepath = a[1] + '1.png'; bpy.ops.render.render(write_still=True)
+setting('plain'); ready(432, 12); s = Specks(44310, Z['bigg']); P = np.zeros((44310, 3)); P[:, :2] = Z['big']; s.go(P, TEAM[Z['bigg'] * 3 % 7]); camera((0, -128, 62), (0, 5, 0), 32, None); t = time.time(); bpy.context.scene.render.filepath = a[1] + '2.png'; bpy.ops.render.render(write_still=True); print('INFO plain %.1f s' % (time.time() - t))

@@ -1,0 +1,106 @@
+{
+ "title": "One More Pebble: the trailer",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "teller": {
+   "voice": "coral",
+   "instructions": "You are a wonderful storyteller telling a true-feeling story to one clever girl of about ten, beside a fire. Warm, wry, full of wonder and secret amusement. A lively, natural storytelling pace that moves along, quick rather than slow, with only short pauses. Every word clear. Never babyish, never sing-song."
+  },
+  "hush": {
+   "voice": "coral",
+   "instructions": "You are a wonderful storyteller at the most wondering moment of the story, telling a great secret to one clever girl of about ten. Hushed and awed but quick with gathering excitement; short pauses only. Every word clear."
+  },
+  "zuri": {
+   "voice": "nova",
+   "pitch": 1.09,
+   "instructions": "You are a nine-year-old girl: bright, serious, curious, a little stubborn. A real child's natural voice, light and quick, full of feeling. Not a cartoon."
+  },
+  "gran": {
+   "voice": "sage",
+   "pitch": 0.93,
+   "instructions": "You are a very old African grandmother by a fire at night. Low, slow, slightly cracked voice, dry humor and deep tenderness."
+  },
+  "tau": {
+   "voice": "nova",
+   "pitch": 1.24,
+   "instructions": "You are a mischievous three-year-old boy playing a trick on his big sister. Gleeful, giggly, sing-song toddler voice. Speak slowly."
+  },
+  "tauq": {
+   "voice": "nova",
+   "pitch": 1.2,
+   "instructions": "You are a three-year-old boy whispering a delicious secret to his big sister. A soft, breathy, happy whisper. Speak slowly."
+  }
+ },
+ "lines": [
+  {
+   "id": "t1",
+   "who": "teller",
+   "text": "Twenty thousand years ago, a girl was laying out pebbles."
+  },
+  {
+   "id": "t2",
+   "who": "teller",
+   "text": "Twelve made a perfect rectangle."
+  },
+  {
+   "id": "t3",
+   "who": "teller",
+   "text": "Thirteen... didn't."
+  },
+  {
+   "id": "t4",
+   "who": "teller",
+   "text": "She called numbers like that stubborn. And the farther she counted, the harder they were to find."
+  },
+  {
+   "id": "t5",
+   "who": "teller",
+   "text": "A proof that is true."
+  },
+  {
+   "id": "t6",
+   "who": "teller",
+   "text": "A bone that is real."
+  },
+  {
+   "id": "t7",
+   "who": "teller",
+   "text": "And a little brother, who always wants..."
+  },
+  {
+   "id": "t8",
+   "who": "hush",
+   "text": "One More Pebble."
+  },
+  {
+   "id": "b3",
+   "who": "tau",
+   "text": "One more!"
+  },
+  {
+   "id": "e2",
+   "who": "zuri",
+   "text": "Grandmother? Do the stubborn numbers ever run out?"
+  },
+  {
+   "id": "e3",
+   "who": "gran",
+   "text": "Everything runs out, little one. The fish. The fire. Even grandmothers."
+  },
+  {
+   "id": "e5",
+   "who": "zuri",
+   "text": "There must be something that never runs out."
+  },
+  {
+   "id": "f5",
+   "who": "zuri",
+   "text": "Tau! You spoiled it!"
+  },
+  {
+   "id": "n4",
+   "who": "tau",
+   "text": "One more!"
+  }
+ ]
+}

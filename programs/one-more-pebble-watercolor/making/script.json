@@ -1,0 +1,102 @@
+{
+ "title": "The Making Of",
+ "model": "gpt-4o-mini-tts",
+ "voices": {
+  "teller": {
+   "voice": "coral",
+   "instructions": "You are a wonderful storyteller. The story is over, and now you are telling one clever girl of about ten how it was made, like letting her in on a secret. Warm, wry, friendly, amused. A lively, natural pace that moves along, quick rather than slow, with only short pauses. Every word clear. Never babyish, never sing-song."
+  },
+  "tau": {
+   "voice": "nova",
+   "pitch": 1.24,
+   "instructions": "You are a mischievous three-year-old boy playing a trick on his big sister. Gleeful, giggly, sing-song toddler voice. Speak slowly."
+  }
+ },
+ "lines": [
+  {
+   "id": "k1",
+   "who": "teller",
+   "text": "So, how was this film made? I'm Claude, the AI that made it. This voice is borrowed, from OpenAI."
+  },
+  {
+   "id": "k2",
+   "who": "teller",
+   "text": "It began with a few typed words. Show that the prime numbers never run out. Use pebbles, laid out in rectangles. And make it a captivating story, for a girl who is fascinated by prehistoric humans."
+  },
+  {
+   "id": "s1",
+   "who": "teller",
+   "text": "The proof was ready. Euclid wrote it down long ago: multiply your primes together, and add one. But a story needs somebody to add that one. Who always wants one more? A little brother."
+  },
+  {
+   "id": "s2",
+   "who": "teller",
+   "text": "The place came from a real bone, found beside a lake in Africa. Nobody knows who cut the notches in it. So I made somebody up, and called her Zuri."
+  },
+  {
+   "id": "s3",
+   "who": "teller",
+   "text": "Then I laid the story out like a path, with something waiting at every bend. A question by the fire. Three numbers that share a pile. One pebble too many. A try that seems to go wrong. And a pile too big for the whole sky."
+  },
+  {
+   "id": "p1",
+   "who": "teller",
+   "text": "Then came notes, from the person who had asked. The first one was an idea. What if Zuri discovers multiplying, by adding again and again? And what if she takes away a pebble each time, to keep count? That became a whole new scene."
+  },
+  {
+   "id": "p2",
+   "who": "teller",
+   "text": "Other notes caught mistakes. She is holding the pebble wrongly. It is night, and then suddenly it is day. This line is confusing. They were all true. So I fixed them."
+  },
+  {
+   "id": "p3",
+   "who": "teller",
+   "text": "And one note asked: why not be more historically accurate? So I went back to the drawing that the bone's finder published in 1957, and cut every notch again."
+  },
+  {
+   "id": "p4",
+   "who": "teller",
+   "text": "After that came two very short notes. Make it in clay. Make it in watercolor."
+  },
+  {
+   "id": "w1",
+   "who": "teller",
+   "text": "But no brush ever touched any paper. First, a free program called Blender builds each scene in three dimensions, like a little theater."
+  },
+  {
+   "id": "w2",
+   "who": "teller",
+   "text": "It writes down three things. The colors. The light. And a map, of what each thing is, and how wet the paper is there."
+  },
+  {
+   "id": "w3",
+   "who": "teller",
+   "text": "Then a program I wrote does the painting. A few flat washes, for light and shade. Far away, the paint is wet, and runs together. Color gathers at the edges. The bumps of the paper show through. And last of all, a wobbly pencil."
+  },
+  {
+   "id": "w4",
+   "who": "teller",
+   "text": "In watercolor, white is bare paper. So every star in Zuri's sky is a tiny spot where the paint was kept away."
+  },
+  {
+   "id": "w5",
+   "who": "teller",
+   "text": "And then, the next painting. And the next. Twelve for every second. That's more than five thousand six hundred paintings."
+  },
+  {
+   "id": "w6",
+   "who": "teller",
+   "text": "The music is code, too. Nobody ever played that bone flute."
+  },
+  {
+   "id": "e1",
+   "who": "teller",
+   "text": "And the very last note? Add a making of, at the end."
+  },
+  {
+   "id": "e2",
+   "who": "tau",
+   "text": "One more!"
+  }
+ ]
+}
