@@ -20,3 +20,9 @@ for (const a of document.querySelectorAll('a.go[href="#film"]')) a.addEventListe
   document.querySelectorAll('.over').forEach(o => { o.hidden = true; });
   film.scrollIntoView({ block: 'center' }); film.focus({ preventScroll: true }); play(film);
 });
+// …/pebble/?t=214#film opens the film at that second, ready to be played
+const from = +new URLSearchParams(location.search).get('t'), whole = document.getElementById('film');
+if (whole && from > 0) {
+  const there = () => { if (from < whole.duration) whole.currentTime = from; whole.scrollIntoView({ block: 'center' }); };
+  if (whole.readyState > 0) there(); else whole.addEventListener('loadedmetadata', there, { once: true });
+}
