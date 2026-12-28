@@ -1,6 +1,6 @@
-// node tools/check.mjs [address] : tries the pages in a silent Chrome of its own: captions, chapter buttons, what a trailer shows when it ends, every link inside the site
+// node tools/check.mjs [address] [pages, such as ,pebble/,soccer/] : tries the pages in a silent Chrome of its own: captions, chapter buttons, what a trailer shows when it ends, every link inside the site
 import { spawn } from 'node:child_process'; import { mkdtempSync, rmSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
-const base = process.argv[2] || 'http://localhost:8491/', dir = mkdtempSync(join(tmpdir(), 'euclid-check-')), port = 9478, wait = ms => new Promise(r => setTimeout(r, ms));
+const base = process.argv[2] || 'http://localhost:8491/', dir = mkdtempSync(join(tmpdir(), 'euclid-check-')), port = 9400 + process.pid % 90, wait = ms => new Promise(r => setTimeout(r, ms));
 const chrome = spawn('C:/Program Files/Google/Chrome/Application/chrome.exe', ['--headless=new', '--mute-audio', '--autoplay-policy=no-user-gesture-required', '--remote-debugging-port=' + port, '--user-data-dir=' + dir, '--no-first-run', '--window-size=1280,900', 'about:blank'], { stdio: 'ignore' });
 let t; for (let i = 0; i < 80 && !t; i++) { try { t = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find(x => x.type === 'page'); } catch { } await wait(250); }
 const ws = new WebSocket(t.webSocketDebuggerUrl); await new Promise(r => ws.onopen = r); let id = 0, bad = 0; const P = new Map(), log = [];
@@ -10,7 +10,7 @@ const ev = async e => { const r = await send('Runtime.evaluate', { expression: `
 const ok = (what, yes, more = '') => { if (!yes) bad++; console.log((yes ? 'ok   ' : 'FAIL ') + what + (more === '' ? '' : ' (' + more + ')')); };
 const until = `const until=async(f,ms=15000)=>{const t=Date.now();while(!f()&&Date.now()-t<ms)await new Promise(r=>setTimeout(r,60));return !!f()};const $=s=>document.querySelector(s);const over=$('.over');const tr=$('#trailer');const film=$('#film');`;
 for (const m of ['Page', 'Runtime', 'Network']) await send(m + '.enable');
-for (const p of ['', 'pebble/', 'pebble/first/', 'pebble/clay/', 'lighthouse/', 'soccer/']) {
+for (const p of (process.argv[3] ?? ',pebble/,pebble/first/,pebble/clay/,lighthouse/,soccer/').split(',')) {
   const n = p || 'front page'; await send('Page.navigate', { url: base + p }); await wait(1500); await ev(until + `await until(()=>[...document.querySelectorAll('video')].every(v=>v.readyState>0))`);
   const c = JSON.parse(await ev(until + `const r=[];for(const v of document.querySelectorAll('video')){const k=v.textTracks[0];k.mode='showing';await until(()=>k.cues&&k.cues.length);r.push([v.id,k.cues?k.cues.length:0,v.duration,k.cues&&k.cues.length?k.cues[k.cues.length-1].endTime:0])}return JSON.stringify(r)`)); for (const [i, k, d, e] of c) ok(`${n} ${i}: captions`, k > 5 && e <= d + 0.1, k + ' captions, ' + d.toFixed(1) + ' s');
   const version = p.split('/').length > 2;          // a page with one film and nothing else
