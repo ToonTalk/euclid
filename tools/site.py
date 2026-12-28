@@ -208,6 +208,7 @@ def front():
   <div class="cards">
 {''.join(card(k) for k in FILMS)}  </div>
 
+  <p class="after"><a href="films/">A short introduction to all five films</a> <span>with the two other versions of One More Pebble</span></p>
 ''' + looks('pebble/', title='One More Pebble in two other looks', text='Zuri’s story was told three times: first in computer animation, then in clay, and then in watercolor. The voices and the music stayed the same.') + f'''  <section class="text">
     <h2>The proof</h2>
     <p>A prime number can’t be split into equal groups, except into groups of one or one single group: 2, 3, 5, 7, 11, 13 and so on. They get rarer and rarer. Around 2,300 years ago, Euclid showed that they never stop.</p>

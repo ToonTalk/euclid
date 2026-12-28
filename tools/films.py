@@ -54,7 +54,9 @@ a {{ color: var(--accent); text-underline-offset: 3px; }}
 .look strong {{ display: block; margin-top: 12px; font-size: 1.15rem; line-height: 1.35; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }}
 .look span {{ display: block; color: var(--quiet); line-height: 1.45; }}
 .side {{ display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; align-items: center; }}
-.go {{ display: inline-block; margin-top: 24px; padding: 11px 24px; border-radius: 999px; background: var(--accent); color: var(--on); font-weight: 600; text-decoration: none; }}
+.watch {{ display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 24px; }}
+.watch span {{ color: var(--quiet); font-size: 1rem; }}
+.go {{ display: inline-block; padding: 11px 24px; border-radius: 999px; background: var(--accent); color: var(--on); font-weight: 600; text-decoration: none; }}
 .go:hover, .look:hover img, .shot:hover img {{ filter: brightness(1.08); }}
 .long {{ color: var(--quiet); }}
 .pair {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; }}
@@ -73,6 +75,7 @@ footer p {{ max-width: 46rem; }}
   <div>
     <h1>The primes never run out</h1>
     <p>Three stories for children, told in five films. They all show the same proof, which Euclid wrote down about 2,300 years ago.</p>
+    <p class="watch"><a class="go" href="{WEB}">Watch the trailer for all three</a> <span>1:08</span></p>
   </div>
   <svg viewBox="0 0 232 152" role="img" aria-label="Thirty pebbles in a rectangle, and one more that doesn’t fit"><g fill="#cfc7b4">{stones}</g><ellipse cx="216" cy="136" rx="13" ry="10.5" fill="#ffc24a"/></svg>
 </div></header>
@@ -86,7 +89,8 @@ footer p {{ max-width: 46rem; }}
     <a class="look" href="{WEB}pebble/clay/"><img {pic('pebble/clay/cover.jpg', 800)} alt="The same moment, as if made of clay"><strong>Clay</strong><span>It looks modeled by hand, but there is no real clay in it. 7:50</span></a>
     <a class="look" href="{WEB}pebble/"><img {pic('pebble/cover-beach.jpg', 800)} alt="The same moment, as if painted in watercolor"><strong>Watercolor</strong><span>As if painted on paper, with a Making Of at the end. 11:02</span></a>
   </div>
-  <p style="margin-top: 32px">Zuri is made up, but the bone in her story is real. The <a href="https://en.wikipedia.org/wiki/Ishango_bone">Ishango bone</a> is about 20,000 years old, and one of its columns of notches is 11, 13, 17 and 19. Nobody knows why.</p>
+  <p class="watch"><a href="{WEB}pebble/#trailer">Watch the trailer</a> <span>1:10, from the watercolor version</span></p>
+  <p>Zuri is made up, but the bone in her story is real. The <a href="https://en.wikipedia.org/wiki/Ishango_bone">Ishango bone</a> is about 20,000 years old, and one of its columns of notches is 11, 13, 17 and 19. Nobody knows why.</p>
 </div></section>
 
 <section class="band lighthouse"><div class="wrap side">
@@ -94,8 +98,8 @@ footer p {{ max-width: 46rem; }}
   <div>
     <h2>The Last Lighthouse</h2>
     <p>Ships cross the dark between two galaxies in jumps, one on every beat of a clock, and on every beat a lighthouse has to shine. The Grand Keeper says the last one is built. Kit, the youngest lamplighter, and Tock, a robot that counts everything, are not so sure.</p>
-    <a class="go" href="{WEB}lighthouse/">Watch The Last Lighthouse</a>
-    <p class="long">Science fiction. 9:54, with a Making Of</p>
+    <p class="watch"><a class="go" href="{WEB}lighthouse/">Watch The Last Lighthouse</a> <a href="{WEB}lighthouse/#trailer">Watch the trailer</a></p>
+    <p class="long">Science fiction. 9:54, with a Making Of. The trailer is 1:10</p>
   </div>
 </div></section>
 
@@ -104,8 +108,8 @@ footer p {{ max-width: 46rem; }}
   <div>
     <h2>The One Left Over</h2>
     <p>On a small Greek island there is a rule on the soccer field: equal teams, nobody left over. Thea always comes last, and makes twelve children thirteen. She thinks about the numbers that never make equal teams, and hopes that they run out.</p>
-    <a class="go" href="{WEB}soccer/">Watch The One Left Over</a>
-    <p class="long">It looks like an oil painting. 9:54, with a Making Of</p>
+    <p class="watch"><a class="go" href="{WEB}soccer/">Watch The One Left Over</a> <a href="{WEB}soccer/#trailer">Watch the trailer</a></p>
+    <p class="long">It looks like an oil painting. 9:54, with a Making Of. The trailer is 1:11</p>
   </div>
 </div></section>
 
@@ -122,7 +126,7 @@ footer p {{ max-width: 46rem; }}
       <p><a href="https://docs.google.com/document/d/1lby-3bB2ye6y4ZhF2TM_2JmfkwxX27K4VF7D1hzuMDs/edit?usp=sharing">Claude made three animated stories about Euclid’s proof there is no limit to the prime numbers</a></p>
     </div>
   </div>
-  <footer><p>The voices are AI-generated, by OpenAI. Trailers, posters and full-quality copies are on <a href="{WEB}">the films’ own site</a>.</p></footer>
+  <footer><p>The voices are AI-generated, by OpenAI. Posters and full-quality copies are on <a href="{WEB}">the films’ own site</a>.</p></footer>
 </div></section>
 </main>
 </body>
