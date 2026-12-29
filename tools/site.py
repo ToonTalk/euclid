@@ -65,6 +65,8 @@ def video(i, folder, src, cover, label, end=''):
     </video>{end}
   </div>
 '''
+def ask(up): return f'''  <p class="after"><a class="go" href="{up}question/">Ask a question about the film</a> <span>or try the proof with pebbles, or plan a story of your own</span></p>
+'''
 def over(links, i): return f'''
     <div class="over" data-for="{i}" hidden>
 {links}
@@ -89,7 +91,7 @@ def film(k):
     <button type="button" data-from="0" data-to="{st:.3f}" style="--len:{st:.0f}"><i></i><span>The film</span><small>{clock(st)}</small></button>
     <button type="button" data-from="{st:.3f}" data-to="{full:.3f}" style="--len:{full - st:.0f}"><i></i><span>The Making Of</span><small>{clock(full - st)}</small></button>
   </div>
-  <p class="text story">{f['about']}</p>
+{ask('../')}  <p class="text story">{f['about']}</p>
 
   <section>
     <h2>The trailer</h2>
@@ -167,7 +169,7 @@ def version(v):
   </header>
 
 ''' + video('film', '', 'film', 'cover.jpg', q['name'])
-    p += f'''  <p class="text story">{q['about']}</p>
+    p += ask('../../') + f'''  <p class="text story">{q['about']}</p>
 
   <section class="text">
     <h2>How it was made</h2>
