@@ -1,6 +1,6 @@
 # The Last Lighthouse
 
-A story film (7:16, with a Making Of 9:54) that proves there are infinitely many prime numbers, for a child who loves science fiction. Made on 26 December 2026. On the web: <https://toontalk.github.io/euclid/lighthouse/>.
+A story film (7:16, with a Making Of 9:59) that proves there are infinitely many prime numbers, for a child who loves science fiction. Made on 26 December 2026. On the web: <https://toontalk.github.io/euclid/lighthouse/>.
 
 Ships cross the Long Dark between two galaxies in jumps, one on every beat of the clock, and on every beat a lighthouse has to shine. Lighthouse number 3 flashes on beats 3, 6, 9 and so on. The lamplighters build a new one only where it is dark, so the lighthouses are the prime numbers. The Grand Keeper declares them finished at 217. Kit, the youngest lamplighter, and Tock, a robot that counts everything, stop the party.
 
@@ -58,3 +58,5 @@ If a shot changes, render the whole shot again: swaying and blinking depend on t
     python making/tools/pages.py film 4                                      # draws it
     python making/tools/sound.py                                             # the film's own band, and the captions
     python making/tools/join.py                                              # behind the film, as a chapter of its own
+
+The last screen gives the address of the page that answers questions about the film, <https://toontalk.github.io/euclid/question/>. It was added on 29 December 2026 by `python tools/ask.py make light` in the `euclid` folder, which makes the last seconds again, five seconds longer; run it after `making/tools/join.py`.

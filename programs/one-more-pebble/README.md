@@ -1,10 +1,12 @@
 # One More Pebble
 
-An eight-minute story film (7:50) that proves there are infinitely many prime numbers, for a girl who is fascinated by prehistoric people. Made on 25 December 2026; the multiplication scene was added the same day, and then three lines got new words, every hand that holds something was remade, and the bone was remodeled on the real one. On the web: <https://toontalk.github.io/euclid/pebble/first/>.
+An eight-minute story film (7:55) that proves there are infinitely many prime numbers, for a girl who is fascinated by prehistoric people. Made on 25 December 2026; the multiplication scene was added the same day, and then three lines got new words, every hand that holds something was remade, and the bone was remodeled on the real one. On the web: <https://toontalk.github.io/euclid/pebble/first/>.
 
 Zuri lives beside a great lake in Africa 20,000 years ago and lays out pebbles in rectangles. Some numbers will not make one, only a long thin line; she calls them stubborn. Her little brother Tau spoils every rectangle with one more pebble, and that joke turns out to be the proof.
 
 - `out/one-more-pebble.mp4`: the film, 1920 × 1080, with captions that can be turned on in players that see them (Windows Media Player does not, inside an .mp4). `out/one-more-pebble.mkv`: the same picture and sound with subtitles Media Player can turn on and off, made by `tools/subtitles.sh`. `out/one-more-pebble-small.mp4`: the copy for a phone. `out/film.srt`: the captions by themselves.
+
+The last screen gives the address of the page that answers questions about the film, <https://toontalk.github.io/euclid/question/>. It was added on 29 December 2026 by `python tools/ask.py make first` in the `euclid` folder, which makes the last seconds again, five seconds longer; run it after `tools/finish.py`.
 
 ## The proof, and where each step is
 

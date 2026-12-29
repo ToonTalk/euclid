@@ -1,6 +1,6 @@
 # The One Left Over
 
-A story film (7:05, with a Making Of 9:54) that proves there are infinitely many prime numbers, for a child who is excited about soccer. It looks like an animation painted in oils. Made on 27 December 2026. On the web: <https://toontalk.github.io/euclid/soccer/>.
+A story film (7:05, with a Making Of 9:59) that proves there are infinitely many prime numbers, for a child who is excited about soccer. It looks like an animation painted in oils. Made on 27 December 2026. On the web: <https://toontalk.github.io/euclid/soccer/>.
 
 On a small Greek island there is a rule on the soccer field: equal teams, nobody left over. Thea lives at the top of all the steps, always comes last, and makes twelve children thirteen. So she sits on the wall and thinks about the numbers that never make equal teams, and hopes that they run out. They don't, and the child who proves it is the one left over. Then she changes the rule.
 
@@ -67,3 +67,5 @@ If a shot changes, record and paint the whole shot again: swaying and blinking d
     python making/tools/pages.py part 0/3                                    # and 1/3 and 2/3: paints it
     python making/tools/sound.py                                             # the film's own band, and the captions
     python making/tools/join.py                                              # behind the film, as a chapter of its own
+
+The last screen gives the address of the page that answers questions about the film, <https://toontalk.github.io/euclid/question/>. It was added on 29 December 2026 by `python tools/ask.py make soccer` in the `euclid` folder, which makes the last seconds again, five seconds longer; run it after `making/tools/join.py`. Its page on the wall is `ask` in `making/pages.json`, made by `making/tools/theater.py wall ask`.

@@ -1,6 +1,6 @@
 # One More Pebble, in watercolor
 
-The 7:50 film "One More Pebble" painted again, with a Making Of of 3:13 behind it (11:02 in all): the same story, voices, music, subtitles and timing, with every picture made as a watercolor on paper. Computer-made, not painted by hand. On the web: <https://toontalk.github.io/euclid/pebble/>.
+The 7:50 film "One More Pebble" painted again, with a Making Of of 3:18 behind it (11:07 in all): the same story, voices, music, subtitles and timing, with every picture made as a watercolor on paper. Computer-made, not painted by hand. On the web: <https://toontalk.github.io/euclid/pebble/>.
 
 It starts from the clay version (`../one-more-pebble-clay`), whose shapes, scenes and twelve poses a second it keeps; neither that folder nor the first film is changed.
 
@@ -29,6 +29,8 @@ It starts from the clay version (`../one-more-pebble-clay`), whose shapes, scene
     python making/tools/sound.py; python making/tools/captions.py; python making/tools/join.py
 
 `tools/finish.py` still makes the film without the Making Of under the name `out/one-more-pebble-watercolor.mp4`; run `making/tools/join.py` after it to put the Making Of back. The closing credits are in two places: `TITLES` in `tools/finish.py` (the end of the story) and `end` in `making/tools/pages.py` (the last page).
+
+The last screen gives the address of the page that answers questions about the film, <https://toontalk.github.io/euclid/question/>. It was added on 29 December 2026 by `python tools/ask.py make water` in the `euclid` folder, which makes the last seconds again, five seconds longer; run it after `making/tools/join.py`.
 
 ## The poster
 

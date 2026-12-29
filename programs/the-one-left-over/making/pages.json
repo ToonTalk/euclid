@@ -260,5 +260,6 @@
 0.28,
 "b"
 ]
-]
+],
+ "ask": [["The One Left Over", 0.42, 0, 1.68, "b"], ["An idea by Ken Kahn, who also sent the notes", 0.21, 0, 1.33, "b"], ["Story, paintings and music made in code by Claude, an AI", 0.17, 0, 1.075, "b"], ["Voices by OpenAI  ·  Scenes built in Blender", 0.17, 0, 0.875, "b"], ["The proof is Euclid’s", 0.17, 0, 0.675, "b"], ["Questions? Ask them here", 0.17, 0, 0.44, "b"], ["toontalk.github.io/euclid/question", 0.235, 0, 0.215, "r"]]
 }

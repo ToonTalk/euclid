@@ -1,10 +1,12 @@
 # One More Pebble, in clay
 
-The clay animation version of [One More Pebble](../one-more-pebble/README.md), made on 26 December 2026: the same story, proof, voices, music and timing (7:50), with every picture made again as if it had been modeled in clay and moved by hand. No real clay was used: it is made in Blender, in code. On the web: <https://toontalk.github.io/euclid/pebble/clay/>.
+The clay animation version of [One More Pebble](../one-more-pebble/README.md), made on 26 December 2026: the same story, proof, voices, music and timing (7:55), with every picture made again as if it had been modeled in clay and moved by hand. No real clay was used: it is made in Blender, in code. On the web: <https://toontalk.github.io/euclid/pebble/clay/>.
 
 - `out/one-more-pebble-clay.mp4`: the film, 1920 × 1080. `.mkv`: the same with subtitles that Windows Media Player can switch on. `-small.mp4`: the copy for a phone. `film.srt` and `-subtitles.txt`: the captions by themselves.
 
 The proof step by step, what is real and what is made up, and how the sound was made are all in the README of the first version; `script.json`, `audio/` and `tools/plan.py` are copies of its files.
+
+The last screen gives the address of the page that answers questions about the film, <https://toontalk.github.io/euclid/question/>. It was added on 29 December 2026 by `python tools/ask.py make clay` in the `euclid` folder, which makes the last seconds again, five seconds longer; run it after `tools/finish.py`.
 
 ## What makes it clay
 

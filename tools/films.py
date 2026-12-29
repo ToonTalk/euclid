@@ -85,9 +85,9 @@ footer p {{ max-width: 46rem; }}
   <p>About 20,000 years ago, beside a lake in Africa, Zuri lays pebbles in rectangles. Some numbers refuse, and make only a line. She calls them stubborn, and she wants to know whether they ever run out. Her little brother Tau always wants one more pebble.</p>
   <p>The story was told three times, with the same voices and music. This is one moment from each film:</p>
   <div class="three">
-    <a class="look" href="{WEB}pebble/first/"><img {pic('pebble/first/cover.jpg', 800)} alt="Zuri and Tau on the beach, in computer animation"><strong>Computer animation</strong><span>The first version. 7:50</span></a>
-    <a class="look" href="{WEB}pebble/clay/"><img {pic('pebble/clay/cover.jpg', 800)} alt="The same moment, as if made of clay"><strong>Clay</strong><span>It looks modeled by hand, but there is no real clay in it. 7:50</span></a>
-    <a class="look" href="{WEB}pebble/"><img {pic('pebble/cover-beach.jpg', 800)} alt="The same moment, as if painted in watercolor"><strong>Watercolor</strong><span>As if painted on paper, with a Making Of at the end. 11:02</span></a>
+    <a class="look" href="{WEB}pebble/first/"><img {pic('pebble/first/cover.jpg', 800)} alt="Zuri and Tau on the beach, in computer animation"><strong>Computer animation</strong><span>The first version. 7:55</span></a>
+    <a class="look" href="{WEB}pebble/clay/"><img {pic('pebble/clay/cover.jpg', 800)} alt="The same moment, as if made of clay"><strong>Clay</strong><span>It looks modeled by hand, but there is no real clay in it. 7:55</span></a>
+    <a class="look" href="{WEB}pebble/"><img {pic('pebble/cover-beach.jpg', 800)} alt="The same moment, as if painted in watercolor"><strong>Watercolor</strong><span>As if painted on paper, with a Making Of at the end. 11:07</span></a>
   </div>
   <p class="watch"><a href="{WEB}pebble/#trailer">Watch the trailer</a> <span>1:10, from the watercolor version</span></p>
   <p>Zuri is made up, but the bone in her story is real. The <a href="https://en.wikipedia.org/wiki/Ishango_bone">Ishango bone</a> is about 20,000 years old, and one of its columns of notches is 11, 13, 17 and 19. Nobody knows why.</p>
@@ -99,7 +99,7 @@ footer p {{ max-width: 46rem; }}
     <h2>The Last Lighthouse</h2>
     <p>Ships cross the dark between two galaxies in jumps, one on every beat of a clock, and on every beat a lighthouse has to shine. The Grand Keeper says the last one is built. Kit, the youngest lamplighter, and Tock, a robot that counts everything, are not so sure.</p>
     <p class="watch"><a class="go" href="{WEB}lighthouse/">Watch The Last Lighthouse</a> <a href="{WEB}lighthouse/#trailer">Watch the trailer</a></p>
-    <p class="long">Science fiction. 9:54, with a Making Of. The trailer is 1:10</p>
+    <p class="long">Science fiction. 9:59, with a Making Of. The trailer is 1:10</p>
   </div>
 </div></section>
 
@@ -109,7 +109,7 @@ footer p {{ max-width: 46rem; }}
     <h2>The One Left Over</h2>
     <p>On a small Greek island there is a rule on the soccer field: equal teams, nobody left over. Thea always comes last, and makes twelve children thirteen. She thinks about the numbers that never make equal teams, and hopes that they run out.</p>
     <p class="watch"><a class="go" href="{WEB}soccer/">Watch The One Left Over</a> <a href="{WEB}soccer/#trailer">Watch the trailer</a></p>
-    <p class="long">It looks like an oil painting. 9:54, with a Making Of. The trailer is 1:11</p>
+    <p class="long">It looks like an oil painting. 9:59, with a Making Of. The trailer is 1:11</p>
   </div>
 </div></section>
 
