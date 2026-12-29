@@ -86,6 +86,17 @@ footer { padding-block: 20px 34px; color: var(--soft); font-size: 16px } footer 
 @media (max-width: 560px) { body { font-size: 16px } .top nav a { padding: 10px 11px } .card { grid-template-columns: minmax(0, 1fr) } .stripbox { grid-template-columns: minmax(0, 1fr) } .nudge { display: none } .gap { display: none } .stage { padding-block: 18px 12px } .ex { gap: 8px; font-size: 14px } #tryask button:nth-child(n+3) { display: none } }
 @media (prefers-reduced-motion: reduce) { .wait::after { animation: none; content: "..." } }
 @media (max-width: 700px) { .foot:focus-within { position: static } }
+/* On paper: dark on white, without buttons; a conversation is printed whole and by itself, without the scenes above it */
+@media print {
+  :root, :root[data-theme] { color-scheme: light; --bg: #fff; --ink: #111; --soft: #444; --line: #bbb; --lake: #fff; --deep: #fff; --onlake: #111; --softlake: #444; --sand: #fff; --onsand: #111; --softsand: #444; --mine: #fff }
+  body { font-size: 11.5pt } .wrap { max-width: none; padding-inline: 0 } .sand { min-height: 0 } .top { color: var(--ink); padding: 0 0 6pt; border-bottom: 1.5pt solid var(--ink) }
+  .top nav, .askbar, .stripbox, .stage .row, .controls, .chips:not(.bone), .btn, .plain, .nudge, .note, #films, .intro p, .own, footer, .card button, .mini button, #addprime, .steps li button { display: none !important }
+  #view-ask:has(#askthread > *) .band { display: none }
+  .stage, .tablebox, .planner, .storyhead { display: block } .screen img, .trio { max-width: 12cm } .talk { max-width: none; padding-block: 12pt 0 } .partner { position: static; max-height: none; margin-top: 18pt }
+  .thread { display: block } .partner .thread, .told, #brieftext, .looked pre { max-height: none; overflow: visible } .thread > * { margin: 0 0 14pt } .thread .me { margin-inline-start: 25%; max-width: none; border: 1pt solid var(--line); font-weight: 700; break-inside: avoid; break-after: avoid }
+  .card { color: var(--ink); border: 1pt solid var(--line); grid-template-columns: 4.6cm minmax(0, 1fr) } .card a { color: var(--ink) } .card, .mini, .it li, .claims li { break-inside: avoid } .it h3 { break-after: avoid } .it pre, .told, #brieftext, .looked pre { border: 1pt solid var(--line) } p { orphans: 2; widows: 2 }
+  .lay canvas, .mini canvas { width: auto; height: auto !important; max-width: min(12cm, 100%); max-height: 12cm; print-color-adjust: exact }
+}
 .own ol { margin: 0 0 .7em; padding-inline-start: 1.4em } .own li { padding: 3px 0 } .own .small { margin: 4px 0 } .own li .small:empty { display: none }
 </style>
 </head>
